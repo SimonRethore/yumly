@@ -129,7 +129,10 @@ class _RecipeDetailState extends ConsumerState<_RecipeDetail> {
                 if (recipeRibbon(recipe) case final status?) ...[
                   Align(
                     alignment: AlignmentDirectional.centerStart,
-                    child: _StatusLabel(status),
+                    child: _StatusLabel(
+                      status,
+                      color: recipeRibbonColor(recipe),
+                    ),
                   ),
                   const SizedBox(height: 8),
                 ],
@@ -232,16 +235,17 @@ class _SectionTitle extends StatelessWidget {
 /// Étiquette « À tester » ou « À revoir » au-dessus du titre, aux couleurs du ruban des
 /// cartes.
 class _StatusLabel extends StatelessWidget {
-  const _StatusLabel(this.label);
+  const _StatusLabel(this.label, {required this.color});
 
   final String label;
+  final Color color;
 
   @override
   Widget build(BuildContext context) {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
       decoration: BoxDecoration(
-        color: AppColors.vertForet,
+        color: color,
         borderRadius: BorderRadius.circular(12),
       ),
       child: Row(

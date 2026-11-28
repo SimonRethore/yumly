@@ -33,4 +33,8 @@ abstract final class AppColors {
   static const Color difficulteMoyen = Color(0xFFF08C1E);
   static const Color difficulteDifficile = Color(0xFFD93B2B);
   static const Color jaugeVide = Color(0xFFDCD2C3);
+
+  /// Ruban et étiquette « À revoir » : orange assombri, texte blanc à 4,6:1
+  /// (WCAG AA).
+  static const Color orangeRevoir = Color(0xFFC25410);
 }

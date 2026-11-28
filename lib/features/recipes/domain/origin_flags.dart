@@ -9,6 +9,7 @@ abstract final class OriginFlags {
     // Régions, rattachées à leur pays.
     'alsacien': 'FR',
     'basque': 'FR',
+    'bourguignon': 'FR',
     'breton': 'FR',
     'bretonne': 'FR',
     'hawaien': 'US',

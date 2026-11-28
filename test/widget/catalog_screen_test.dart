@@ -25,8 +25,8 @@ void main() {
       // (horloge des tests au 10 octobre).
       expect(find.text('De saison'), findsOneWidget);
       // Le compteur est sous les rubriques de l'accueil.
-      await scrollTo(tester, find.text('69 recettes'));
-      expect(find.text('69 recettes'), findsOneWidget);
+      await scrollTo(tester, find.text('82 recettes'));
+      expect(find.text('82 recettes'), findsOneWidget);
       // Ordre alphabétique par défaut : les cartes sont plus bas.
       await scrollTo(tester, find.widgetWithText(RecipeCard, 'Flammekueche'));
       await scrollTo(
@@ -339,7 +339,7 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(find.widgetWithText(ChoiceChip, label));
       await tester.pumpAndSettle();
-      await tester.tap(find.text('Voir 69 recettes'));
+      await tester.tap(find.text('Voir 82 recettes'));
       await tester.pumpAndSettle();
     }
 

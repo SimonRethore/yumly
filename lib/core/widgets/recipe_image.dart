@@ -15,6 +15,7 @@ class RecipeImage extends StatelessWidget {
     this.iconSize = 48,
     this.ribbon,
     this.ribbonLocation = BannerLocation.topStart,
+    this.ribbonColor = AppColors.vertForet,
   });
 
   final String? asset;
@@ -22,6 +23,7 @@ class RecipeImage extends StatelessWidget {
   final double iconSize;
   final String? ribbon;
   final BannerLocation ribbonLocation;
+  final Color ribbonColor;
 
   @override
   Widget build(BuildContext context) {
@@ -44,6 +46,7 @@ class RecipeImage extends StatelessWidget {
           child: RecipeRibbon(
             message: ribbon!,
             location: ribbonLocation,
+            color: ribbonColor,
             child: content,
           ),
         ),
@@ -61,11 +64,13 @@ class RecipeRibbon extends StatelessWidget {
     super.key,
     required this.message,
     required this.location,
+    this.color = AppColors.vertForet,
     required this.child,
   });
 
   final String message;
   final BannerLocation location;
+  final Color color;
   final Widget child;
 
   @override
@@ -74,6 +79,7 @@ class RecipeRibbon extends StatelessWidget {
       foregroundPainter: _RibbonPainter(
         message: message,
         location: location,
+        color: color,
         textDirection: Directionality.of(context),
       ),
       child: child,
@@ -85,6 +91,7 @@ class _RibbonPainter extends CustomPainter {
   _RibbonPainter({
     required this.message,
     required this.location,
+    required this.color,
     required this.textDirection,
   });
 
@@ -108,6 +115,7 @@ class _RibbonPainter extends CustomPainter {
 
   final String message;
   final BannerLocation location;
+  final Color color;
   final TextDirection textDirection;
 
   @override
@@ -134,7 +142,7 @@ class _RibbonPainter extends CustomPainter {
         _rect,
         const BoxShadow(color: Color(0x7F000000), blurRadius: 6).toPaint(),
       )
-      ..drawRect(_rect, Paint()..color = AppColors.vertForet);
+      ..drawRect(_rect, Paint()..color = color);
     final text = TextPainter(
       text: TextSpan(text: message, style: _textStyle),
       textAlign: TextAlign.center,
@@ -151,6 +159,7 @@ class _RibbonPainter extends CustomPainter {
   bool shouldRepaint(_RibbonPainter old) =>
       message != old.message ||
       location != old.location ||
+      color != old.color ||
       textDirection != old.textDirection;
 }
 

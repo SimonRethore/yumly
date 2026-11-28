@@ -23,7 +23,7 @@
         { "ingredientId": "boeuf-hache", "name": "Bœuf haché", "quantity": 350, "unit": "g", "category": "viandes_poissons" },
         { "ingredientId": "oignon", "name": "Oignon", "quantity": 1, "unit": "piece", "category": "fruits_legumes" },
         { "ingredientId": "huile-olive", "name": "Huile d’olive", "quantity": 1, "unit": "c_a_s", "category": "epicerie_seche" },
-        { "ingredientId": "beurre", "name": "Beurre", "quantity": 125, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 125, "unit": "g", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "farine", "name": "Farine", "quantity": 2, "unit": "c_a_s", "category": "epicerie_seche" },
         { "ingredientId": "lait", "name": "Lait", "quantity": 0.5, "unit": "l", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "gruyere-rape", "name": "Gruyère râpé", "quantity": 100, "unit": "g", "category": "produits_laitiers_alternatives" }
@@ -89,7 +89,7 @@
       "restTimeMinutes": 0,
       "defaultServings": 4,
       "ingredients": [
-        { "ingredientId": "beurre", "name": "Beurre", "quantity": 50, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 50, "unit": "g", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "oignon", "name": "Oignon", "quantity": 2, "unit": "piece", "category": "fruits_legumes" },
         { "ingredientId": "ail", "name": "Gousse d’ail", "quantity": 2, "unit": "piece", "category": "fruits_legumes" },
         { "ingredientId": "boeuf-hache", "name": "Bœuf haché", "quantity": 500, "unit": "g", "category": "viandes_poissons" },
@@ -133,7 +133,7 @@
         { "ingredientId": "jambon-blanc", "name": "Tranche de jambon blanc", "quantity": 4, "unit": "piece", "category": "viandes_poissons" },
         { "ingredientId": "bechamel", "name": "Béchamel toute prête", "quantity": 50, "unit": "cl", "category": "epicerie_seche" },
         { "ingredientId": "gruyere-rape", "name": "Gruyère râpé", "quantity": 150, "unit": "g", "category": "produits_laitiers_alternatives" },
-        { "ingredientId": "beurre", "name": "Beurre", "quantity": 20, "unit": "g", "category": "produits_laitiers_alternatives" }
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 20, "unit": "g", "category": "produits_laitiers_alternatives" }
       ],
       "steps": [
         { "order": 1, "text": "Préchauffer le four à 240 °C (th. 8)." },
@@ -322,7 +322,7 @@
         { "ingredientId": "oeuf", "name": "Œuf", "quantity": 3, "unit": "piece", "category": "produits_frais" },
         { "ingredientId": "gruyere-rape", "name": "Gruyère râpé", "quantity": 100, "unit": "g", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "creme-fraiche-epaisse", "name": "Crème fraîche épaisse", "quantity": 25, "unit": "cl", "category": "produits_laitiers_alternatives" },
-        { "ingredientId": "beurre", "name": "Beurre", "quantity": 15, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 15, "unit": "g", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "sel", "name": "Sel", "category": "epices_condiments", "quantityNote": "au goût" },
         { "ingredientId": "poivre", "name": "Poivre", "category": "epices_condiments", "quantityNote": "au goût" }
       ],
@@ -355,7 +355,7 @@
       "defaultServings": 1,
       "ingredients": [
         { "ingredientId": "galette-sarrasin", "name": "Galette de sarrasin", "quantity": 1, "unit": "piece", "category": "boulangerie" },
-        { "ingredientId": "beurre", "name": "Beurre", "quantity": 5, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 5, "unit": "g", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "jambon-blanc", "name": "Tranche de jambon blanc", "quantity": 1, "unit": "piece", "category": "viandes_poissons" },
         { "ingredientId": "creme-fraiche-epaisse", "name": "Crème fraîche épaisse", "quantity": 3, "unit": "cl", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "oeuf", "name": "Œuf", "quantity": 1, "unit": "piece", "category": "produits_frais" },
@@ -399,7 +399,7 @@
         { "ingredientId": "lait", "name": "Lait", "quantity": 70, "unit": "cl", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "rhum", "name": "Rhum", "quantity": 1, "unit": "cl", "category": "boissons" },
         { "ingredientId": "sucre-poudre", "name": "Sucre en poudre", "category": "epicerie_seche", "quantityNote": "pour la pâte et le service" },
-        { "ingredientId": "beurre", "name": "Beurre", "quantity": 30, "unit": "g", "category": "produits_laitiers_alternatives" }
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 30, "unit": "g", "category": "produits_laitiers_alternatives" }
       ],
       "steps": [
         { "order": 1, "text": "Mettre la farine et le sucre vanillé dans le saladier, puis mélanger." },
@@ -603,7 +603,7 @@
         { "ingredientId": "oignon", "name": "Oignon", "quantity": 1, "unit": "piece", "category": "fruits_legumes" },
         { "ingredientId": "coulis-tomate", "name": "Coulis de tomate", "quantity": 40, "unit": "cl", "category": "epicerie_seche" },
         { "ingredientId": "creme-liquide", "name": "Crème liquide", "quantity": 10, "unit": "cl", "category": "produits_laitiers_alternatives" },
-        { "ingredientId": "beurre", "name": "Beurre", "quantity": 80, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 80, "unit": "g", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "huile-tournesol", "name": "Huile de tournesol", "quantity": 6, "unit": "c_a_s", "category": "epicerie_seche" },
         { "ingredientId": "sucre-poudre", "name": "Sucre en poudre", "quantity": 1, "unit": "c_a_c", "category": "epicerie_seche" },
         { "ingredientId": "garam-masala", "name": "Garam masala", "quantity": 4, "unit": "c_a_c", "category": "epices_condiments" },
@@ -651,7 +651,7 @@
         { "ingredientId": "riz", "name": "Riz basmati", "quantity": 150, "unit": "g", "category": "epicerie_seche" },
         { "ingredientId": "curcuma-poudre", "name": "Curcuma en poudre", "quantity": 1, "unit": "c_a_c", "category": "epices_condiments" },
         { "ingredientId": "cube-bouillon-volaille", "name": "Cube de bouillon de volaille", "quantity": 1, "unit": "piece", "category": "epicerie_seche" },
-        { "ingredientId": "beurre", "name": "Beurre", "quantity": 10, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 10, "unit": "g", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "chair-a-saucisse", "name": "Chair à saucisse", "quantity": 250, "unit": "g", "category": "viandes_poissons" },
         { "ingredientId": "epices-mexicaines", "name": "Épices mexicaines", "quantity": 3, "unit": "c_a_c", "category": "epices_condiments" },
         { "ingredientId": "chair-tomates", "name": "Chair de tomates", "quantity": 400, "unit": "g", "category": "epicerie_seche" },
@@ -854,7 +854,7 @@
         { "ingredientId": "levure-chimique", "name": "Levure chimique", "quantity": 4, "unit": "g", "category": "epicerie_seche" },
         { "ingredientId": "sucre-poudre", "name": "Sucre en poudre", "quantity": 2, "unit": "c_a_s", "category": "epicerie_seche" },
         { "ingredientId": "sel", "name": "Sel", "quantity": 1, "unit": "pincee", "category": "epices_condiments" },
-        { "ingredientId": "beurre", "name": "Beurre", "category": "produits_laitiers_alternatives", "quantityNote": "pour la cuisson" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "category": "produits_laitiers_alternatives", "quantityNote": "pour la cuisson" },
         { "ingredientId": "sirop-erable", "name": "Sirop d’érable", "category": "epicerie_seche", "quantityNote": "pour servir" }
       ],
       "steps": [
@@ -888,7 +888,7 @@
         { "ingredientId": "mozzarella", "name": "Mozzarella", "quantity": 250, "unit": "g", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "boeuf-hache", "name": "Bœuf haché", "quantity": 250, "unit": "g", "category": "viandes_poissons" },
         { "ingredientId": "oignon", "name": "Oignon", "quantity": 3, "unit": "piece", "category": "fruits_legumes" },
-        { "ingredientId": "beurre", "name": "Beurre", "quantity": 20, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 20, "unit": "g", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "creme-liquide", "name": "Crème liquide", "quantity": 10, "unit": "cl", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "origan", "name": "Origan séché", "quantity": 1, "unit": "c_a_c", "category": "epices_condiments" },
         { "ingredientId": "sel", "name": "Sel", "category": "epices_condiments", "quantityNote": "au goût" },
@@ -908,7 +908,7 @@
     {
       "id": "cookies-024",
       "title": "Cookies",
-      "status": "a_tester",
+      "status": "realisee",
       "description": "Des cookies maison aux pépites de chocolat noir, prêts en 25 minutes.",
       "imageAsset": "assets/recipes/24-cookies.jpg",
       "dietTypes": ["vegetarian"],
@@ -923,7 +923,7 @@
       "defaultServings": 4,
       "ingredients": [
         { "ingredientId": "chocolat-noir-nestle-dessert", "name": "Chocolat noir Nestlé Dessert", "quantity": 100, "unit": "g", "category": "epicerie_seche" },
-        { "ingredientId": "beurre", "name": "Beurre", "quantity": 85, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 85, "unit": "g", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "sucre-poudre", "name": "Sucre en poudre", "quantity": 85, "unit": "g", "category": "epicerie_seche" },
         { "ingredientId": "oeuf", "name": "Œuf", "quantity": 1, "unit": "piece", "category": "produits_frais" },
         { "ingredientId": "sucre-vanille", "name": "Sachet de sucre vanillé", "quantity": 1, "unit": "piece", "category": "epicerie_seche" },
@@ -964,7 +964,7 @@
         { "ingredientId": "ail", "name": "Gousse d’ail", "quantity": 2, "unit": "piece", "category": "fruits_legumes" },
         { "ingredientId": "lait", "name": "Lait", "quantity": 1, "unit": "l", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "creme-liquide", "name": "Crème liquide", "quantity": 30, "unit": "cl", "category": "produits_laitiers_alternatives" },
-        { "ingredientId": "beurre", "name": "Beurre", "quantity": 100, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 100, "unit": "g", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "muscade", "name": "Noix de muscade", "category": "epices_condiments", "quantityNote": "au goût" },
         { "ingredientId": "sel", "name": "Sel", "category": "epices_condiments", "quantityNote": "au goût" },
         { "ingredientId": "poivre", "name": "Poivre", "category": "epices_condiments", "quantityNote": "au goût" }
@@ -1082,7 +1082,7 @@
       "ingredients": [
         { "ingredientId": "pate-brisee", "name": "Pâte brisée prête à dérouler", "quantity": 1, "unit": "piece", "category": "produits_frais" },
         { "ingredientId": "lardons", "name": "Lardons", "quantity": 200, "unit": "g", "category": "viandes_poissons" },
-        { "ingredientId": "beurre", "name": "Beurre", "quantity": 30, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 30, "unit": "g", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "oeuf", "name": "Œuf", "quantity": 3, "unit": "piece", "category": "produits_frais" },
         { "ingredientId": "creme-fraiche-epaisse", "name": "Crème fraîche épaisse", "quantity": 20, "unit": "cl", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "lait", "name": "Lait", "quantity": 20, "unit": "cl", "category": "produits_laitiers_alternatives" },
@@ -1152,7 +1152,7 @@
       "ingredients": [
         { "ingredientId": "semoule", "name": "Semoule moyenne", "quantity": 300, "unit": "g", "category": "epicerie_seche" },
         { "ingredientId": "cube-bouillon-volaille", "name": "Cube de bouillon de volaille", "quantity": 1, "unit": "piece", "category": "epicerie_seche" },
-        { "ingredientId": "beurre", "name": "Beurre", "quantity": 30, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 30, "unit": "g", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "epices-marocaines", "name": "Mélange d’épices marocain", "quantity": 4, "unit": "c_a_c", "category": "epices_condiments" },
         { "ingredientId": "filet-poulet", "name": "Filet de poulet", "quantity": 4, "unit": "piece", "category": "viandes_poissons" },
         { "ingredientId": "oignon", "name": "Oignon", "quantity": 2, "unit": "piece", "category": "fruits_legumes" },
@@ -1207,7 +1207,7 @@
         { "ingredientId": "roquette-mache", "name": "Salade roquette-mâche", "quantity": 80, "unit": "g", "category": "fruits_legumes" },
         { "ingredientId": "cube-bouillon-legumes", "name": "Cube de bouillon de légumes", "quantity": 2, "unit": "piece", "category": "epicerie_seche" },
         { "ingredientId": "huile-olive", "name": "Huile d’olive", "quantity": 2, "unit": "c_a_s", "category": "epicerie_seche" },
-        { "ingredientId": "beurre", "name": "Beurre", "quantity": 35, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 35, "unit": "g", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "vinaigre-vin-blanc", "name": "Vinaigre de vin blanc", "quantity": 2, "unit": "c_a_s", "category": "epices_condiments" },
         { "ingredientId": "sel", "name": "Sel", "category": "epices_condiments", "quantityNote": "au goût" },
         { "ingredientId": "poivre", "name": "Poivre", "category": "epices_condiments", "quantityNote": "au goût" }
@@ -1409,7 +1409,7 @@
         { "ingredientId": "olives-vertes", "name": "Olives vertes dénoyautées", "quantity": 150, "unit": "g", "category": "epicerie_seche" },
         { "ingredientId": "gruyere-rape", "name": "Gruyère râpé", "quantity": 75, "unit": "g", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "levure-chimique", "name": "Levure chimique", "quantity": 11, "unit": "g", "category": "epicerie_seche" },
-        { "ingredientId": "beurre", "name": "Beurre", "category": "produits_laitiers_alternatives", "quantityNote": "pour le moule" }
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "category": "produits_laitiers_alternatives", "quantityNote": "pour le moule" }
       ],
       "steps": [
         { "order": 1, "text": "Préchauffer le four à 180 °C (th. 6)." },
@@ -1447,7 +1447,7 @@
         { "ingredientId": "oeuf", "name": "Œuf", "quantity": 3, "unit": "piece", "category": "produits_frais" },
         { "ingredientId": "lait", "name": "Lait", "quantity": 125, "unit": "ml", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "huile-olive", "name": "Huile d’olive", "quantity": 3, "unit": "c_a_s", "category": "epicerie_seche" },
-        { "ingredientId": "beurre", "name": "Beurre", "category": "produits_laitiers_alternatives", "quantityNote": "pour le moule" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "category": "produits_laitiers_alternatives", "quantityNote": "pour le moule" },
         { "ingredientId": "sel", "name": "Sel", "category": "epices_condiments", "quantityNote": "au goût" },
         { "ingredientId": "poivre", "name": "Poivre", "category": "epices_condiments", "quantityNote": "au goût" }
       ],
@@ -1699,7 +1699,7 @@
         { "ingredientId": "bicarbonate", "name": "Bicarbonate alimentaire", "quantity": 1, "unit": "c_a_c", "category": "epicerie_seche" },
         { "ingredientId": "sucre-poudre", "name": "Sucre en poudre", "quantity": 150, "unit": "g", "category": "epicerie_seche" },
         { "ingredientId": "oeuf", "name": "Œuf", "quantity": 2, "unit": "piece", "category": "produits_frais" },
-        { "ingredientId": "beurre", "name": "Beurre", "quantity": 110, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 110, "unit": "g", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "lait", "name": "Lait", "quantity": 120, "unit": "ml", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "vanille-liquide", "name": "Vanille liquide", "quantity": 1, "unit": "c_a_c", "category": "epicerie_seche" },
         { "ingredientId": "sel", "name": "Sel", "quantity": 1, "unit": "pincee", "category": "epices_condiments" }
@@ -1911,7 +1911,7 @@
     {
       "id": "pates-pesto-petits-pois-burrata-049",
       "title": "Pâtes au pesto, petits pois & burrata",
-      "status": "a_tester",
+      "status": "realisee",
       "description": "Des penne enrobées de pesto et de petits pois, servies avec une burrata crémeuse et quelques feuilles de basilic frais.",
       "imageAsset": "assets/recipes/49-pates-pesto-petits-pois-burrata.jpg",
       "origin": "Italien",
@@ -1945,7 +1945,7 @@
     {
       "id": "enchiladas-poulet-050",
       "title": "Enchiladas au poulet",
-      "status": "a_tester",
+      "status": "realisee",
       "description": "Des tortillas de maïs garnies de poulet effiloché aux épices, nappées d’une sauce enchilada rouge maison et gratinées au cheddar.",
       "imageAsset": "assets/recipes/50-enchiladas-poulet.jpg",
       "origin": "Tex-Mex",
@@ -2058,7 +2058,7 @@
     {
       "id": "brownies-noix-053",
       "title": "Brownies aux noix",
-      "status": "a_tester",
+      "status": "realisee",
       "description": "Des brownies denses et fondants, avec très peu de farine et des cerneaux de noix concassés, à découper en 6 carrés.",
       "imageAsset": "assets/recipes/53-brownies-noix.jpg",
       "dietTypes": ["vegetarian"],
@@ -2073,7 +2073,7 @@
       "defaultServings": 6,
       "ingredients": [
         { "ingredientId": "chocolat-noir-nestle-dessert", "name": "Chocolat noir Nestlé Dessert", "quantity": 200, "unit": "g", "category": "epicerie_seche" },
-        { "ingredientId": "beurre", "name": "Beurre", "quantity": 125, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 125, "unit": "g", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "sucre-poudre", "name": "Sucre en poudre", "quantity": 200, "unit": "g", "category": "epicerie_seche" },
         { "ingredientId": "oeuf", "name": "Œuf", "quantity": 4, "unit": "piece", "category": "produits_frais" },
         { "ingredientId": "farine", "name": "Farine", "quantity": 2, "unit": "c_a_s", "category": "epicerie_seche" },
@@ -2116,7 +2116,7 @@
         { "ingredientId": "levure-chimique", "name": "Levure chimique", "quantity": 5, "unit": "g", "category": "epicerie_seche" },
         { "ingredientId": "sel", "name": "Sel", "quantity": 1, "unit": "pincee", "category": "epices_condiments" },
         { "ingredientId": "huile-tournesol", "name": "Huile de tournesol", "quantity": 6, "unit": "cl", "category": "epicerie_seche" },
-        { "ingredientId": "beurre", "name": "Beurre", "category": "produits_laitiers_alternatives", "quantityNote": "pour le moule" }
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "category": "produits_laitiers_alternatives", "quantityNote": "pour le moule" }
       ],
       "steps": [
         { "order": 1, "text": "Préchauffer le four à 180 °C (th. 6). Beurrer un moule rond de 22 à 24 cm." },
@@ -2180,7 +2180,7 @@
       "servingsUnit": { "singular": "cannelé", "plural": "cannelés" },
       "ingredients": [
         { "ingredientId": "lait", "name": "Lait", "quantity": 50, "unit": "cl", "category": "produits_laitiers_alternatives" },
-        { "ingredientId": "beurre", "name": "Beurre", "quantity": 70, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 70, "unit": "g", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "sucre-poudre", "name": "Sucre en poudre", "quantity": 300, "unit": "g", "category": "epicerie_seche" },
         { "ingredientId": "farine", "name": "Farine", "quantity": 150, "unit": "g", "category": "epicerie_seche" },
         { "ingredientId": "oeuf", "name": "Œuf", "quantity": 2, "unit": "piece", "category": "produits_frais" },
@@ -2218,7 +2218,7 @@
         { "ingredientId": "poireau", "name": "Poireau", "quantity": 3, "unit": "piece", "category": "fruits_legumes" },
         { "ingredientId": "pomme-de-terre", "name": "Pomme de terre", "quantity": 1, "unit": "kg", "category": "fruits_legumes" },
         { "ingredientId": "ail", "name": "Gousse d’ail", "quantity": 2, "unit": "piece", "category": "fruits_legumes" },
-        { "ingredientId": "beurre", "name": "Beurre", "quantity": 45, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 45, "unit": "g", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "cube-bouillon-volaille", "name": "Cube de bouillon de volaille", "quantity": 3, "unit": "piece", "category": "epicerie_seche" },
         { "ingredientId": "creme-liquide", "name": "Crème liquide", "quantity": 20, "unit": "cl", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "pain-de-campagne", "name": "Tranche de pain de campagne", "quantity": 2, "unit": "piece", "category": "boulangerie" },
@@ -2293,7 +2293,7 @@
         { "ingredientId": "potimarron", "name": "Potimarron", "quantity": 1.2, "unit": "kg", "category": "fruits_legumes" },
         { "ingredientId": "echalote", "name": "Échalote", "quantity": 2, "unit": "piece", "category": "fruits_legumes" },
         { "ingredientId": "ail", "name": "Gousse d’ail", "quantity": 1, "unit": "piece", "category": "fruits_legumes" },
-        { "ingredientId": "beurre", "name": "Beurre", "quantity": 50, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 50, "unit": "g", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "lait", "name": "Lait", "quantity": 60, "unit": "cl", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "creme-liquide", "name": "Crème liquide", "quantity": 10, "unit": "cl", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "gingembre-frais", "name": "Gingembre frais", "category": "fruits_legumes", "quantityNote": "2 lamelles" },
@@ -2357,7 +2357,7 @@
     {
       "id": "curry-crevettes-lait-coco-061",
       "title": "Curry de crevettes au lait de coco",
-      "status": "a_tester",
+      "status": "realisee",
       "description": "Des crevettes revenues avec oignon et ail, mijotées quelques minutes au curry dans du lait de coco. Un plat express, prêt en 20 minutes.",
       "imageAsset": "assets/recipes/61-curry-crevettes-lait-coco.jpg",
       "origin": "Indien",
@@ -2396,7 +2396,7 @@
     {
       "id": "tagliatelles-saumon-citron-062",
       "title": "Tagliatelles au saumon à la sauce au citron",
-      "status": "a_tester",
+      "status": "realisee",
       "description": "Des tagliatelles fraîches enrobées d’une sauce crème, moutarde et citron, avec des dés de saumon juste saisis au beurre. Servies avec du persil et du parmesan.",
       "imageAsset": "assets/recipes/62-tagliatelles-saumon-citron.jpg",
       "origin": "Italien",
@@ -2411,7 +2411,7 @@
       "ingredients": [
         { "ingredientId": "tagliatelles-fraiches", "name": "Tagliatelles fraîches", "quantity": 500, "unit": "g", "category": "produits_frais" },
         { "ingredientId": "filet-saumon", "name": "Filet de saumon sans peau", "quantity": 600, "unit": "g", "category": "viandes_poissons" },
-        { "ingredientId": "beurre", "name": "Beurre", "quantity": 60, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 60, "unit": "g", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "creme-liquide", "name": "Crème liquide", "quantity": 20, "unit": "cl", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "citron", "name": "Citron", "quantity": 1, "unit": "piece", "category": "fruits_legumes" },
         { "ingredientId": "moutarde", "name": "Moutarde", "quantity": 0.5, "unit": "c_a_s", "category": "epices_condiments" },
@@ -2584,7 +2584,7 @@
         { "ingredientId": "epinards", "name": "Épinards (jeunes pousses)", "quantity": 100, "unit": "g", "category": "fruits_legumes" },
         { "ingredientId": "grana-padano-copeaux", "name": "Copeaux de grana padano", "quantity": 20, "unit": "g", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "cube-bouillon-legumes", "name": "Cube de bouillon de légumes", "quantity": 1, "unit": "piece", "category": "epicerie_seche" },
-        { "ingredientId": "beurre", "name": "Beurre", "quantity": 10, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 10, "unit": "g", "category": "produits_laitiers_alternatives" },
         { "ingredientId": "huile-olive", "name": "Huile d’olive", "quantity": 1, "unit": "c_a_s", "category": "epicerie_seche" },
         { "ingredientId": "vinaigre-balsamique-blanc", "name": "Vinaigre balsamique blanc", "quantity": 1, "unit": "c_a_s", "category": "epices_condiments" },
         { "ingredientId": "sel", "name": "Sel", "category": "epices_condiments", "quantityNote": "au goût" },
@@ -2692,7 +2692,7 @@
     {
       "id": "mijote-porc-petits-pois-paprika-069",
       "title": "Mijoté de porc aux petits pois & paprika fumé",
-      "status": "a_tester",
+      "status": "realisee",
       "description": "Des émincés de porc dorés, mijotés dans une sauce crémeuse à la tomate, au paprika fumé et aux herbes de Provence avec carotte et petits pois, servis sur du riz jasmin.",
       "imageAsset": "assets/recipes/69-mijote-porc-petits-pois-paprika.jpg",
       "origin": "Français",
@@ -2732,6 +2732,630 @@
       ],
       "equipment": ["Casserole avec couvercle", "Marmite ou grande casserole avec couvercle", "Poêle", "Passoire", "Éplucheur", "Couteau", "Planche à découper"],
       "sourceUrl": "https://www.hellofresh.fr/recipes/mijote-de-porc-aux-petits-pois-and-paprika-fume-6a5de25c788d6aebbf5cc0d6"
+    },
+    {
+      "id": "banana-bread-070",
+      "title": "Banana bread",
+      "status": "a_tester",
+      "description": "Le cake à la banane américain, à la mie dense et parfumée : bananes bien mûres, cassonade, miel et une pointe de cannelle.",
+      "imageAsset": "assets/recipes/70-banana-bread.jpg",
+      "dietTypes": ["vegetarian"],
+      "origin": "Américain",
+      "course": "dessert",
+      "seasons": ["printemps", "ete", "automne", "hiver"],
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "difficulty": "facile",
+      "prepTimeMinutes": 20,
+      "cookTimeMinutes": 70,
+      "restTimeMinutes": 10,
+      "defaultServings": 10,
+      "ingredients": [
+        { "ingredientId": "banane", "name": "Banane", "quantity": 3, "unit": "piece", "category": "fruits_legumes" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 120, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "cassonade", "name": "Cassonade", "quantity": 140, "unit": "g", "category": "epicerie_seche" },
+        { "ingredientId": "vanille-liquide", "name": "Vanille liquide", "quantity": 1, "unit": "c_a_c", "category": "epicerie_seche" },
+        { "ingredientId": "cannelle", "name": "Cannelle en poudre", "quantity": 1, "unit": "c_a_c", "category": "epices_condiments" },
+        { "ingredientId": "muscade", "name": "Noix de muscade", "category": "epices_condiments", "quantityNote": "¼ c. à c. râpée" },
+        { "ingredientId": "bicarbonate", "name": "Bicarbonate alimentaire", "quantity": 1, "unit": "c_a_c", "category": "epicerie_seche" },
+        { "ingredientId": "levure-chimique", "name": "Levure chimique", "quantity": 5, "unit": "g", "category": "epicerie_seche" },
+        { "ingredientId": "sel", "name": "Sel", "quantity": 1, "unit": "c_a_c", "category": "epices_condiments" },
+        { "ingredientId": "miel", "name": "Miel", "quantity": 4, "unit": "c_a_s", "category": "epicerie_seche" },
+        { "ingredientId": "oeuf", "name": "Œuf", "quantity": 2, "unit": "piece", "category": "produits_frais" },
+        { "ingredientId": "farine", "name": "Farine", "quantity": 270, "unit": "g", "category": "epicerie_seche" },
+        { "ingredientId": "confiture-abricots", "name": "Confiture d’abricots", "quantity": 3, "unit": "c_a_s", "category": "epicerie_seche", "quantityNote": "facultatif, ou marmelade d’orange" },
+        { "ingredientId": "cerneaux-noix", "name": "Cerneaux de noix", "quantity": 60, "unit": "g", "category": "epicerie_seche", "quantityNote": "facultatif" }
+      ],
+      "steps": [
+        { "order": 1, "text": "Sortir le beurre un peu à l’avance : il doit être mou mais encore frais.\nPréchauffer le four à 165 °C (th. 5-6) et beurrer légèrement le moule à cake, en gardant le reste du beurre pour la pâte." },
+        { "order": 2, "text": "Éplucher les bananes (plus elles sont mûres, plus le cake est parfumé) et les écraser à la fourchette.\nConcasser grossièrement les noix si on en met." },
+        { "order": 3, "text": "Dans un saladier, battre le beurre avec la cassonade, la vanille, la cannelle, la muscade, le bicarbonate, la levure et le sel jusqu’à obtenir un mélange lisse." },
+        { "order": 4, "text": "Ajouter les bananes écrasées, le miel, les œufs et la confiture si on en met, et mélanger. Il peut rester quelques morceaux de banane, et la pâte peut sembler un peu tranchée : c’est normal." },
+        { "order": 5, "text": "Ajouter la farine et les noix, et mélanger juste assez pour obtenir une pâte homogène, sans trop travailler." },
+        { "order": 6, "text": "Verser la pâte dans le moule, lisser le dessus et laisser reposer 10 minutes à température ambiante." },
+        { "order": 7, "text": "Enfourner 45 minutes, puis couvrir le dessus d’une feuille d’aluminium sans serrer pour qu’il ne brunisse pas trop, et poursuivre 25 minutes.\nLe cake est cuit quand un cure-dent planté au centre ressort avec quelques miettes humides, sans pâte crue. Sinon, prolonger jusqu’à 5 minutes." },
+        { "order": 8, "text": "Laisser tiédir 10 minutes dans le moule, puis démouler et laisser refroidir complètement sur une grille avant de trancher." }
+      ],
+      "equipment": ["Four", "Saladier", "Batteur électrique ou fouet", "Fourchette", "Spatule", "Moule à cake (environ 23 × 13 cm)", "Papier aluminium", "Cure-dent", "Grille à pâtisserie", "Balance de cuisine"],
+      "sourceUrl": "https://www.kingarthurbaking.com/recipes/banana-bread-recipe"
+    },
+    {
+      "id": "ile-flottante-071",
+      "title": "Île flottante",
+      "status": "a_tester",
+      "description": "Le classique des bistrots : des blancs en neige pochés sur une crème anglaise à la vanille, avec un filet de caramel blond et des amandes grillées.",
+      "imageAsset": "assets/recipes/71-ile-flottante.jpg",
+      "dietTypes": ["vegetarian"],
+      "origin": "Français",
+      "course": "dessert",
+      "seasons": ["printemps", "ete", "automne", "hiver"],
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "difficulty": "moyen",
+      "prepTimeMinutes": 20,
+      "cookTimeMinutes": 25,
+      "restTimeMinutes": 60,
+      "defaultServings": 4,
+      "ingredients": [
+        { "ingredientId": "lait", "name": "Lait", "quantity": 50, "unit": "cl", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "gousse-vanille", "name": "Gousse de vanille", "quantity": 1, "unit": "piece", "category": "epicerie_seche" },
+        { "ingredientId": "oeuf", "name": "Œuf", "quantity": 4, "unit": "piece", "category": "produits_frais" },
+        { "ingredientId": "sucre-poudre", "name": "Sucre en poudre", "quantity": 170, "unit": "g", "category": "epicerie_seche" },
+        { "ingredientId": "sel", "name": "Sel", "quantity": 1, "unit": "pincee", "category": "epices_condiments" },
+        { "ingredientId": "citron", "name": "Citron", "quantity": 0.5, "unit": "piece", "category": "fruits_legumes" },
+        { "ingredientId": "amandes-effilees", "name": "Amandes effilées", "quantity": 30, "unit": "g", "category": "epicerie_seche" }
+      ],
+      "steps": [
+        { "order": 1, "text": "Fendre la gousse de vanille dans la longueur et en gratter les graines. Porter le lait à ébullition avec la gousse et les graines, puis couper le feu et laisser infuser 5 minutes. Retirer la gousse." },
+        { "order": 2, "text": "Séparer les blancs des jaunes, en gardant les blancs pour les îles. Dans un saladier, fouetter les jaunes avec la moitié du sucre jusqu’à ce que le mélange blanchisse." },
+        { "order": 3, "text": "Verser le lait chaud sur les jaunes en fouettant, puis remettre le tout dans la casserole à feu doux. Remuer sans arrêt à la cuillère en bois, sans jamais faire bouillir : la crème est prise quand la mousse blanche en surface disparaît et qu’elle nappe la cuillère.\nSi elle commence à faire des grumeaux, plonger aussitôt le fond de la casserole dans de l’eau froide et fouetter vivement." },
+        { "order": 4, "text": "Verser la crème dans un plat creux, laisser refroidir, puis la mettre au réfrigérateur au moins 1 heure." },
+        { "order": 5, "text": "Faire chauffer une grande casserole d’eau jusqu’à ce qu’elle frémisse, sans gros bouillons : sinon les blancs gonflent puis retombent et deviennent caoutchouteux." },
+        { "order": 6, "text": "Monter les blancs en neige ferme avec le sel, puis ajouter peu à peu un quart du sucre en continuant de battre." },
+        { "order": 7, "text": "Former des boules de blancs avec deux cuillères à soupe et les pocher dans l’eau frémissante, environ 30 secondes à 1 minute de chaque côté. Les égoutter sur du papier absorbant." },
+        { "order": 8, "text": "Faire dorer les amandes à sec dans une poêle, en remuant, puis les réserver." },
+        { "order": 9, "text": "Juste avant de servir, faire un caramel blond dans une petite casserole avec le reste du sucre, un filet de jus de citron et ½ c. à s. d’eau par personne, sans remuer." },
+        { "order": 10, "text": "Déposer les blancs sur la crème anglaise, puis les décorer de filets de caramel et d’amandes grillées." }
+      ],
+      "equipment": ["Casserole", "Grande casserole", "Petite casserole", "Saladier", "Fouet", "Batteur électrique", "Cuillère en bois", "Écumoire", "Poêle", "Plat creux", "Papier absorbant", "Balance de cuisine"],
+      "sourceUrl": "https://www.marmiton.org/recettes/recette_iles-flottantes_22034.aspx"
+    },
+    {
+      "id": "quatre-quarts-072",
+      "title": "Quatre-quarts breton",
+      "status": "a_tester",
+      "description": "Le gâteau breton aux quatre ingrédients à parts égales, au beurre demi-sel, avec sa fente dorée sur le dessus.",
+      "imageAsset": "assets/recipes/72-quatre-quarts.jpg",
+      "dietTypes": ["vegetarian"],
+      "origin": "Breton",
+      "course": "dessert",
+      "seasons": ["printemps", "ete", "automne", "hiver"],
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "difficulty": "facile",
+      "prepTimeMinutes": 15,
+      "cookTimeMinutes": 45,
+      "restTimeMinutes": 0,
+      "defaultServings": 6,
+      "ingredients": [
+        { "ingredientId": "oeuf", "name": "Œuf", "quantity": 4, "unit": "piece", "category": "produits_frais" },
+        { "ingredientId": "sucre-poudre", "name": "Sucre en poudre", "quantity": 200, "unit": "g", "category": "epicerie_seche" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 210, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "farine", "name": "Farine", "quantity": 200, "unit": "g", "category": "epicerie_seche" },
+        { "ingredientId": "levure-chimique", "name": "Levure chimique", "quantity": 5, "unit": "g", "category": "epicerie_seche" }
+      ],
+      "steps": [
+        { "order": 1, "text": "Préchauffer le four à 200 °C (th. 6-7). Beurrer le moule à cake avec une noix de beurre, puis le fariner légèrement.\nFaire fondre le reste du beurre et le laisser tiédir : trop chaud, il cuirait les œufs." },
+        { "order": 2, "text": "Dans un saladier, fouetter les œufs avec le sucre." },
+        { "order": 3, "text": "Ajouter le beurre fondu tiède et mélanger." },
+        { "order": 4, "text": "Mélanger la farine et la levure, puis les verser en pluie dans le saladier. Mélanger juste assez pour obtenir une pâte lisse." },
+        { "order": 5, "text": "Verser la pâte dans le moule et enfourner 10 minutes à 200 °C." },
+        { "order": 6, "text": "Sortir le moule et fendre le dessus du gâteau sur toute la longueur, sur 1 cm de profondeur, avec la lame d’un couteau beurrée : le gâteau gonflera de façon régulière.\nBaisser le four à 180 °C (th. 6) et poursuivre 30 à 35 minutes. Le gâteau est cuit quand la lame d’un couteau plantée au centre ressort sèche. Si le dessus colore trop vite, le couvrir d’une feuille d’aluminium." },
+        { "order": 7, "text": "Laisser tiédir quelques minutes, puis démouler et laisser refroidir sur une grille." }
+      ],
+      "equipment": ["Four", "Saladier", "Fouet", "Petite casserole", "Moule à cake", "Couteau", "Grille à pâtisserie", "Balance de cuisine"],
+      "sourceUrl": "https://morbihan.com/decouvrir/gastronomie-bretonne/carnet-des-recettes/recette-du-quatre-quarts-breton"
+    },
+    {
+      "id": "marbre-chocolat-073",
+      "title": "Marbré au chocolat",
+      "status": "a_tester",
+      "description": "Un cake vanille et chocolat noir très moelleux, allégé par des blancs en neige, d’après le quatre-quarts d’une grand-mère.",
+      "imageAsset": "assets/recipes/73-marbre-chocolat.jpg",
+      "dietTypes": ["vegetarian"],
+      "origin": "Français",
+      "course": "dessert",
+      "seasons": ["printemps", "ete", "automne", "hiver"],
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "difficulty": "facile",
+      "prepTimeMinutes": 20,
+      "cookTimeMinutes": 35,
+      "restTimeMinutes": 0,
+      "defaultServings": 6,
+      "ingredients": [
+        { "ingredientId": "oeuf", "name": "Œuf", "quantity": 5, "unit": "piece", "category": "produits_frais" },
+        { "ingredientId": "sucre-poudre", "name": "Sucre en poudre", "quantity": 125, "unit": "g", "category": "epicerie_seche" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 130, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "farine", "name": "Farine", "quantity": 125, "unit": "g", "category": "epicerie_seche" },
+        { "ingredientId": "levure-chimique", "name": "Levure chimique", "quantity": 11, "unit": "g", "category": "epicerie_seche" },
+        { "ingredientId": "sucre-vanille", "name": "Sachet de sucre vanillé", "quantity": 1, "unit": "piece", "category": "epicerie_seche" },
+        { "ingredientId": "chocolat-noir-nestle-dessert", "name": "Chocolat noir Nestlé Dessert", "quantity": 125, "unit": "g", "category": "epicerie_seche" }
+      ],
+      "steps": [
+        { "order": 1, "text": "Préchauffer le four à 180 °C (th. 6). Beurrer le moule à cake avec une noix de beurre.\nFaire fondre le reste du beurre et le laisser tiédir. Faire fondre le chocolat au bain-marie." },
+        { "order": 2, "text": "Séparer les blancs des jaunes de 4 œufs, en gardant le dernier œuf entier. Battre les jaunes avec le sucre jusqu’à ce que le mélange blanchisse." },
+        { "order": 3, "text": "Ajouter l’œuf entier et bien mélanger, puis incorporer le beurre fondu, et enfin la farine tamisée avec la levure." },
+        { "order": 4, "text": "Partager la pâte en deux dans deux saladiers : ajouter le sucre vanillé dans l’un et le chocolat fondu dans l’autre." },
+        { "order": 5, "text": "Monter les blancs en neige ferme, puis en incorporer la moitié dans chaque pâte, délicatement, sans les casser, pour garder une texture mousseuse." },
+        { "order": 6, "text": "Verser dans le moule une couche de pâte vanille, puis une couche de pâte au chocolat, et ainsi de suite jusqu’à épuisement des pâtes. Passer une fourchette en zigzag dans la pâte pour dessiner les marbrures, sans trop mélanger." },
+        { "order": 7, "text": "Enfourner environ 35 minutes. Vérifier dès 30 minutes : sortir le cake dès que la pointe d’un couteau ressort propre, pour qu’il ne sèche pas.\nLaisser refroidir avant de démouler." }
+      ],
+      "equipment": ["Four", "Deux saladiers", "Fouet", "Batteur électrique", "Maryse", "Petite casserole", "Bain-marie", "Moule à cake", "Fourchette", "Couteau", "Balance de cuisine"],
+      "sourceUrl": "https://cuisine.journaldesfemmes.fr/recette/312618-cake-marbre-ultra-moelleux"
+    },
+    {
+      "id": "tarte-aux-pommes-074",
+      "title": "Tarte aux pommes",
+      "status": "a_tester",
+      "description": "Une pâte brisée maison, une fine couche de compote à la cannelle et une rosace de pommes caramélisées à la cassonade.",
+      "imageAsset": "assets/recipes/74-tarte-aux-pommes.jpg",
+      "dietTypes": ["vegetarian"],
+      "origin": "Français",
+      "course": "dessert",
+      "seasons": ["automne", "hiver"],
+      "months": [9, 10, 11, 12, 1, 2],
+      "difficulty": "facile",
+      "prepTimeMinutes": 30,
+      "cookTimeMinutes": 45,
+      "restTimeMinutes": 30,
+      "defaultServings": 8,
+      "ingredients": [
+        { "ingredientId": "farine", "name": "Farine", "quantity": 200, "unit": "g", "category": "epicerie_seche" },
+        { "ingredientId": "sucre-glace", "name": "Sucre glace", "quantity": 1, "unit": "c_a_s", "category": "epicerie_seche" },
+        { "ingredientId": "sel", "name": "Sel", "quantity": 1, "unit": "pincee", "category": "epices_condiments" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 120, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "pomme", "name": "Pomme (Golden ou Reinette)", "quantity": 5, "unit": "piece", "category": "fruits_legumes" },
+        { "ingredientId": "cannelle", "name": "Cannelle en poudre", "quantity": 1, "unit": "pincee", "category": "epices_condiments" },
+        { "ingredientId": "vanille-liquide", "name": "Vanille liquide", "category": "epicerie_seche", "quantityNote": "quelques gouttes" },
+        { "ingredientId": "cassonade", "name": "Cassonade", "quantity": 2, "unit": "c_a_s", "category": "epicerie_seche" }
+      ],
+      "steps": [
+        { "order": 1, "text": "Pâte brisée : dans un saladier, mélanger la farine, le sucre glace et le sel. Ajouter le beurre froid coupé en morceaux, en gardant quelques noisettes pour le dessus de la tarte, et sabler du bout des doigts jusqu’à obtenir une texture de sable." },
+        { "order": 2, "text": "Ajouter l’eau froide (2,5 cl pour 100 g de farine) et rassembler la pâte en boule sans trop la travailler. La filmer et la laisser reposer 30 minutes au réfrigérateur (ou 5 minutes au congélateur)." },
+        { "order": 3, "text": "Compote, pendant le repos de la pâte : éplucher une des pommes, retirer le cœur et la couper en petits morceaux. La mettre dans une petite casserole avec 1 c. à s. d’eau, la cannelle et la vanille.\nCuire à feu doux et à couvert 15 à 20 minutes en remuant de temps en temps, jusqu’à ce que les morceaux s’écrasent facilement. Écraser à la fourchette et laisser tiédir." },
+        { "order": 4, "text": "Préchauffer le four à 200 °C (th. 6-7). Étaler la pâte sur 3 mm d’épaisseur entre deux feuilles de papier cuisson, en garnir un moule à tarte de 25 cm, couper l’excédent et piquer le fond à la fourchette." },
+        { "order": 5, "text": "Étaler la compote en couche fine sur le fond de tarte.\nÉplucher les autres pommes, retirer le cœur et les couper en lamelles très fines. Les disposer en rosace sur la compote, de l’extérieur vers le centre, en les faisant se chevaucher pour couvrir tout le fond." },
+        { "order": 6, "text": "Parsemer de petits morceaux du beurre réservé et saupoudrer de cassonade." },
+        { "order": 7, "text": "Enfourner, baisser le four à 180 °C (th. 6) et cuire 40 à 45 minutes, jusqu’à ce que la tarte soit dorée et les pommes tendres." },
+        { "order": 8, "text": "Laisser refroidir complètement dans le moule avant de démouler.\nLa tarte se garde 3 à 5 jours au réfrigérateur, bien filmée." }
+      ],
+      "equipment": ["Four", "Saladier", "Rouleau à pâtisserie", "Papier cuisson", "Moule à tarte 25 cm", "Petite casserole", "Économe", "Couteau", "Planche à découper", "Fourchette", "Balance de cuisine"],
+      "sourceUrl": "https://sweetlycakes.com/tarte-aux-pommes"
+    },
+    {
+      "id": "puree-pommes-de-terre-075",
+      "title": "Purée de pommes de terre",
+      "status": "a_tester",
+      "description": "La purée de pommes de terre de tous les jours, écrasée au presse-purée avec du lait chaud, du beurre demi-sel, une pointe d’ail et de muscade.",
+      "imageAsset": "assets/recipes/75-puree-pommes-de-terre.jpg",
+      "dietTypes": ["vegetarian"],
+      "origin": "Français",
+      "course": "accompagnement",
+      "seasons": ["printemps", "ete", "automne", "hiver"],
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "difficulty": "facile",
+      "prepTimeMinutes": 15,
+      "cookTimeMinutes": 25,
+      "restTimeMinutes": 0,
+      "defaultServings": 6,
+      "ingredients": [
+        { "ingredientId": "pomme-de-terre", "name": "Pomme de terre", "quantity": 1, "unit": "kg", "category": "fruits_legumes" },
+        { "ingredientId": "ail", "name": "Gousse d’ail", "quantity": 1, "unit": "piece", "category": "fruits_legumes" },
+        { "ingredientId": "lait", "name": "Lait", "quantity": 20, "unit": "cl", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 50, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "muscade", "name": "Noix de muscade", "quantity": 3, "unit": "pincee", "category": "epices_condiments" },
+        { "ingredientId": "sel", "name": "Sel", "category": "epices_condiments", "quantityNote": "au goût" },
+        { "ingredientId": "poivre", "name": "Poivre", "category": "epices_condiments", "quantityNote": "au goût" }
+      ],
+      "steps": [
+        { "order": 1, "text": "Éplucher les pommes de terre (de préférence une variété farineuse, type Bintje), les laver et les couper en gros morceaux. Peler la gousse d’ail." },
+        { "order": 2, "text": "Porter une grande casserole d’eau salée à ébullition. Y plonger les pommes de terre et l’ail, et cuire 20 minutes environ, jusqu’à ce que la lame d’un couteau s’enfonce sans résistance." },
+        { "order": 3, "text": "En fin de cuisson, faire chauffer le lait dans une petite casserole, sans le faire bouillir." },
+        { "order": 4, "text": "Égoutter les pommes de terre et l’ail, puis les écraser au presse-purée directement dans la casserole. Ne pas utiliser de mixeur : la purée deviendrait élastique." },
+        { "order": 5, "text": "Incorporer le lait chaud en filet, puis le beurre coupé en petits morceaux, en mélangeant jusqu’à obtenir une purée lisse." },
+        { "order": 6, "text": "Juste avant de servir, réchauffer quelques minutes à feu doux en remuant, sans laisser bouillir. Assaisonner de muscade, de sel et de poivre." }
+      ],
+      "equipment": ["Grande casserole", "Petite casserole", "Économe", "Couteau", "Planche à découper", "Passoire", "Presse-purée", "Cuillère en bois"],
+      "sourceUrl": "https://www.jardiner-malin.fr/recettes/puree-maison.html"
+    },
+    {
+      "id": "naan-ail-076",
+      "title": "Naan à l’ail",
+      "status": "a_tester",
+      "description": "Des pains indiens moelleux au yaourt, cuits à la poêle jusqu’à ce que les bulles grillent, puis badigeonnés de beurre à l’ail frais et à la coriandre.",
+      "imageAsset": "assets/recipes/76-naan-ail.jpg",
+      "dietTypes": ["vegetarian"],
+      "origin": "Indien",
+      "course": "accompagnement",
+      "seasons": ["printemps", "ete", "automne", "hiver"],
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "difficulty": "moyen",
+      "prepTimeMinutes": 45,
+      "cookTimeMinutes": 20,
+      "restTimeMinutes": 60,
+      "defaultServings": 6,
+      "servingsUnit": { "singular": "naan", "plural": "naans" },
+      "ingredients": [
+        { "ingredientId": "farine", "name": "Farine", "quantity": 300, "unit": "g", "category": "epicerie_seche" },
+        { "ingredientId": "levure-boulanger-seche", "name": "Levure de boulanger sèche instantanée", "quantity": 5, "unit": "g", "category": "epicerie_seche" },
+        { "ingredientId": "sucre-poudre", "name": "Sucre en poudre", "quantity": 1, "unit": "pincee", "category": "epicerie_seche" },
+        { "ingredientId": "yaourt-nature", "name": "Yaourt nature", "quantity": 60, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "huile-tournesol", "name": "Huile de tournesol", "quantity": 2, "unit": "c_a_s", "category": "epicerie_seche" },
+        { "ingredientId": "sel", "name": "Sel", "quantity": 0.5, "unit": "c_a_c", "category": "epices_condiments" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 60, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "ail", "name": "Gousse d’ail", "quantity": 2, "unit": "piece", "category": "fruits_legumes" },
+        { "ingredientId": "coriandre", "name": "Coriandre fraîche", "category": "fruits_legumes", "quantityNote": "1 petite poignée" },
+        { "ingredientId": "fleur-de-sel", "name": "Fleur de sel", "category": "epices_condiments", "quantityNote": "pour finir" }
+      ],
+      "steps": [
+        { "order": 1, "text": "Dans un bol, mélanger de l’eau tiède (43 à 46 °C, chaude au doigt sans brûler ; 50 g pour 100 g de farine), la levure et le sucre. Laisser reposer 5 à 10 minutes, jusqu’à ce que le mélange mousse." },
+        { "order": 2, "text": "Dans un grand saladier, réunir le yaourt, la farine, les trois quarts de l’huile, le sel et la levure activée. Mélanger jusqu’à obtenir une pâte grossière." },
+        { "order": 3, "text": "Pétrir 4 à 5 minutes sur un plan de travail légèrement fariné, jusqu’à ce que la pâte soit lisse. Fariner le moins possible : la pâte doit rester souple." },
+        { "order": 4, "text": "Remettre la pâte dans le saladier, couvrir d’un film ou d’un torchon humide et laisser lever 1 heure à température ambiante." },
+        { "order": 5, "text": "Beurre à l’ail, pendant la levée : faire fondre le beurre dans une petite casserole, ajouter l’ail haché finement et laisser frémir 2 à 3 minutes à feu doux pour adoucir l’ail. Hors du feu, ajouter la coriandre ciselée et garder au chaud." },
+        { "order": 6, "text": "Diviser la pâte en 6 morceaux égaux (une balance aide) et les bouler. Huiler légèrement un pâton et l’étaler en ovale d’environ 3 mm d’épaisseur, à la taille de la poêle. Couvrir les naans étalés pendant qu’on prépare les autres.\nFacultatif : parsemer une face de graines de cumin ou de nigelle et les enfoncer au rouleau." },
+        { "order": 7, "text": "Chauffer une poêle en fonte (ou en inox) à feu moyen. Si elle accroche, la graisser avec le reste de l’huile.\nPoser un ou deux naans, sans y toucher, jusqu’à ce que de nombreuses bulles se forment sur le dessus et que le dessous soit doré, puis retourner. Compter 1 min 30 à 2 minutes par face : les bulles doivent griller et noircir par endroits." },
+        { "order": 8, "text": "Dès la sortie de la poêle, badigeonner chaque naan de beurre à l’ail et parsemer de fleur de sel. Garder au chaud sous une feuille d’aluminium pendant la cuisson des autres, et servir chaud.\nLes naans se gardent 2 jours à température ambiante dans une boîte (pas au réfrigérateur, ils rassissent plus vite) et se congèlent jusqu’à 2 mois, avant d’être badigeonnés." }
+      ],
+      "equipment": ["Bol", "Grand saladier", "Film alimentaire", "Petite casserole", "Rouleau à pâtisserie", "Poêle en fonte", "Pinceau", "Couteau", "Balance de cuisine"],
+      "sourceUrl": "https://bakerbettie.com/homemade-garlic-naan-recipe/"
+    },
+    {
+      "id": "boeuf-bourguignon-077",
+      "title": "Bœuf bourguignon",
+      "status": "a_revoir",
+      "description": "Le bourguignon de Paul Bocuse : bœuf mijoté 2 h 30 au vin rouge avec lardons, oignons grelots et carottes, relevé d’une touche de cognac et de zeste d’orange.",
+      "imageAsset": "assets/recipes/77-boeuf-bourguignon.jpg",
+      "origin": "Bourguignon",
+      "course": "plat",
+      "seasons": ["automne", "hiver"],
+      "months": [10, 11, 12, 1, 2, 3],
+      "difficulty": "moyen",
+      "prepTimeMinutes": 30,
+      "cookTimeMinutes": 200,
+      "restTimeMinutes": 0,
+      "defaultServings": 6,
+      "ingredients": [
+        { "ingredientId": "boeuf-bourguignon", "name": "Bœuf à bourguignon (paleron, macreuse ou gîte)", "quantity": 1500, "unit": "g", "category": "viandes_poissons" },
+        { "ingredientId": "lardons", "name": "Lardons", "quantity": 200, "unit": "g", "category": "viandes_poissons" },
+        { "ingredientId": "oignon-grelot", "name": "Oignon grelot", "quantity": 18, "unit": "piece", "category": "fruits_legumes" },
+        { "ingredientId": "carotte", "name": "Carotte", "quantity": 6, "unit": "piece", "category": "fruits_legumes" },
+        { "ingredientId": "celeri-branche", "name": "Branche de céleri", "quantity": 3, "unit": "piece", "category": "fruits_legumes" },
+        { "ingredientId": "ail", "name": "Gousse d’ail", "quantity": 6, "unit": "piece", "category": "fruits_legumes" },
+        { "ingredientId": "orange", "name": "Orange", "quantity": 1, "unit": "piece", "category": "fruits_legumes" },
+        { "ingredientId": "champignons-paris", "name": "Champignons de Paris", "quantity": 300, "unit": "g", "category": "fruits_legumes" },
+        { "ingredientId": "bouquet-garni", "name": "Bouquet garni", "quantity": 1, "unit": "piece", "category": "epices_condiments" },
+        { "ingredientId": "beurre-demi-sel", "name": "Beurre demi-sel", "quantity": 110, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "farine", "name": "Farine", "quantity": 1.5, "unit": "c_a_s", "category": "epicerie_seche" },
+        { "ingredientId": "concentre-tomates", "name": "Concentré de tomates", "quantity": 25, "unit": "g", "category": "epicerie_seche" },
+        { "ingredientId": "vin-rouge", "name": "Vin rouge (bourgogne)", "quantity": 150, "unit": "cl", "category": "boissons" },
+        { "ingredientId": "cognac", "name": "Cognac", "quantity": 9, "unit": "cl", "category": "boissons" },
+        { "ingredientId": "sel", "name": "Sel", "category": "epices_condiments", "quantityNote": "au goût" },
+        { "ingredientId": "poivre", "name": "Poivre", "category": "epices_condiments", "quantityNote": "au goût" }
+      ],
+      "steps": [
+        { "order": 1, "text": "Couper le bœuf en morceaux de la taille d’un œuf, les sécher avec du papier absorbant, puis saler et poivrer.\nÉplucher les oignons grelots en les laissant entiers. Éplucher les carottes et les couper en tronçons de 5 cm. Couper le céleri en longs morceaux. Peler l’ail et l’émincer finement. Prélever le zeste de l’orange en larges rubans à l’économe, sans la peau blanche." },
+        { "order": 2, "text": "Dans une grande cocotte en fonte, faire fondre le beurre, en gardant une noix pour les champignons. Faire revenir les oignons grelots à feu doux, sans les colorer, puis ajouter les lardons et cuire 3 minutes. Les retirer à l’écumoire et les réserver." },
+        { "order": 3, "text": "Monter le feu et faire dorer la viande sur toutes ses faces, en 2 ou 3 fois pour ne pas surcharger la cocotte : les morceaux doivent saisir, pas bouillir." },
+        { "order": 4, "text": "Remettre toute la viande, les oignons et les lardons dans la cocotte. Ajouter les carottes, le céleri, le bouquet garni et une pincée de sel. Baisser le feu, couvrir et laisser étuver 30 minutes." },
+        { "order": 5, "text": "Retirer la viande et la réserver. Saupoudrer la farine dans la cocotte, mélanger et cuire 1 minute, puis incorporer le concentré de tomates." },
+        { "order": 6, "text": "Verser le vin rouge, puis l’eau (12,5 cl par personne) et le cognac, en grattant bien les sucs au fond de la cocotte. Ajouter l’ail et le zeste d’orange, puis porter à ébullition." },
+        { "order": 7, "text": "Remettre la viande, couvrir et laisser mijoter 2 h 30 à tout petit feu : la sauce doit à peine frémir. On peut aussi cuire la cocotte couverte au four à 150 °C (th. 5), la viande sera encore plus fondante." },
+        { "order": 8, "text": "20 minutes avant la fin, nettoyer les champignons, les couper en quartiers et les faire dorer à la poêle dans le beurre réservé. Saler et les ajouter dans la cocotte pour la fin de la cuisson." },
+        { "order": 9, "text": "Retirer le bouquet garni et le zeste d’orange, puis rectifier l’assaisonnement. Servir avec des pommes de terre sautées, des tagliatelles ou du riz.\nLe bourguignon est encore meilleur réchauffé : le préparer la veille, le laisser refroidir à couvert, le réfrigérer une nuit, retirer la graisse figée en surface, puis le réchauffer 1 heure à feu doux." }
+      ],
+      "equipment": ["Grande cocotte en fonte avec couvercle", "Poêle", "Écumoire", "Cuillère en bois", "Économe", "Couteau", "Planche à découper", "Papier absorbant"],
+      "sourceUrl": "https://cuisinedaubery.com/recipe/boeuf-bourguignon"
+    },
+    {
+      "id": "tarte-tomate-moutarde-078",
+      "title": "Tarte à la tomate et à la moutarde",
+      "status": "realisee",
+      "description": "La tarte d’été classique : pâte feuilletée tartinée de moutarde, une couche d’emmental qui protège la pâte du jus, et une rosace de tomates à l’origan.",
+      "imageAsset": "assets/recipes/78-tarte-tomate-moutarde.jpg",
+      "dietTypes": ["vegetarian"],
+      "origin": "Français",
+      "course": "plat",
+      "seasons": ["ete"],
+      "months": [6, 7, 8, 9],
+      "difficulty": "facile",
+      "prepTimeMinutes": 15,
+      "cookTimeMinutes": 30,
+      "restTimeMinutes": 0,
+      "defaultServings": 4,
+      "ingredients": [
+        { "ingredientId": "pate-feuilletee", "name": "Pâte feuilletée prête à dérouler", "quantity": 1, "unit": "piece", "category": "produits_frais" },
+        { "ingredientId": "moutarde", "name": "Moutarde", "quantity": 3, "unit": "c_a_s", "category": "epices_condiments" },
+        { "ingredientId": "emmental", "name": "Emmental", "quantity": 150, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "tomate", "name": "Tomate", "quantity": 4, "unit": "piece", "category": "fruits_legumes" },
+        { "ingredientId": "origan", "name": "Origan séché", "quantity": 1, "unit": "c_a_c", "category": "epices_condiments" },
+        { "ingredientId": "huile-olive", "name": "Huile d’olive", "category": "epicerie_seche", "quantityNote": "un filet" },
+        { "ingredientId": "sel", "name": "Sel", "category": "epices_condiments", "quantityNote": "au goût" },
+        { "ingredientId": "poivre", "name": "Poivre", "category": "epices_condiments", "quantityNote": "au goût" }
+      ],
+      "steps": [
+        { "order": 1, "text": "Préchauffer le four à 200 °C (th. 6-7)." },
+        { "order": 2, "text": "Dérouler la pâte feuilletée dans un cercle ou un moule à tarte de 28 cm, posé sur une plaque. Couper au couteau la pâte qui dépasse." },
+        { "order": 3, "text": "Tartiner le fond de pâte de moutarde (mi-forte de préférence), sans faire une couche trop épaisse qui rendrait la tarte trop piquante." },
+        { "order": 4, "text": "Couper l’emmental en fines tranches et en recouvrir la moutarde : cette couche empêche le jus des tomates de détremper la pâte. On peut remplacer l’emmental par du comté." },
+        { "order": 5, "text": "Choisir des tomates fermes et peu juteuses. Les couper en rondelles d’environ 3 mm avec un couteau à dents et les disposer en rosace sur le fromage, en les faisant se chevaucher." },
+        { "order": 6, "text": "Parsemer d’origan, arroser d’un filet d’huile d’olive, puis saler et poivrer." },
+        { "order": 7, "text": "Enfourner en bas du four, pour bien cuire le dessous de la pâte, pendant 25 à 30 minutes, jusqu’à ce qu’elle soit bien dorée. Démouler et servir chaud, avec une salade verte." }
+      ],
+      "equipment": ["Four", "Moule à tarte 28 cm", "Plaque de cuisson", "Couteau à dents", "Couteau", "Planche à découper"],
+      "sourceUrl": "https://www.meilleurduchef.com/fr/recette/tarte-moutarde.html"
+    },
+    {
+      "id": "oeufs-benedicte-079",
+      "title": "Œufs Bénédicte",
+      "status": "a_tester",
+      "description": "Le classique du brunch : muffins anglais grillés, bacon, œufs pochés au jaune coulant et sauce hollandaise montée en 2 minutes au mixeur plongeant.",
+      "imageAsset": "assets/recipes/79-oeufs-benedicte.jpg",
+      "origin": "Américain",
+      "course": "petit_dejeuner",
+      "seasons": ["printemps", "ete", "automne", "hiver"],
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "difficulty": "moyen",
+      "prepTimeMinutes": 5,
+      "cookTimeMinutes": 20,
+      "restTimeMinutes": 0,
+      "defaultServings": 4,
+      "ingredients": [
+        { "ingredientId": "oeuf", "name": "Œuf", "quantity": 11, "unit": "piece", "category": "produits_frais" },
+        { "ingredientId": "beurre-doux", "name": "Beurre doux", "quantity": 185, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "citron", "name": "Citron", "quantity": 0.5, "unit": "piece", "category": "fruits_legumes" },
+        { "ingredientId": "piment-cayenne", "name": "Piment de Cayenne en poudre", "quantity": 2, "unit": "pincee", "category": "epices_condiments" },
+        { "ingredientId": "sel", "name": "Sel", "quantity": 0.25, "unit": "c_a_c", "category": "epices_condiments" },
+        { "ingredientId": "bacon", "name": "Tranche de bacon", "quantity": 8, "unit": "piece", "category": "viandes_poissons" },
+        { "ingredientId": "muffin-anglais", "name": "Muffin anglais", "quantity": 4, "unit": "piece", "category": "boulangerie" },
+        { "ingredientId": "ciboulette", "name": "Ciboulette", "category": "fruits_legumes", "quantityNote": "quelques brins" },
+        { "ingredientId": "persil", "name": "Persil", "category": "fruits_legumes", "quantityNote": "quelques brins" }
+      ],
+      "steps": [
+        { "order": 1, "text": "Préchauffer le four à 50 °C : il sert à garder la garniture au chaud.\nFaire dorer le bacon à la poêle avec une noisette de beurre (10 g), 2 à 3 minutes par face, puis le mettre dans un petit plat, le couvrir de papier aluminium et le garder dans le four." },
+        { "order": 2, "text": "Couper les muffins anglais en deux, les griller légèrement et les garder au chaud dans le four, posés sur une grille." },
+        { "order": 3, "text": "Sauce hollandaise : séparer les blancs des jaunes de 3 gros œufs (55 à 60 g), à la sortie du réfrigérateur car ils se séparent plus facilement froids (les blancs ne servent pas). Mettre les jaunes dans un récipient haut et étroit, dans lequel le mixeur plongeant touche le fond. Ajouter 1,5 c. à s. d’eau, le jus du demi-citron (environ 1,5 c. à s.), le piment de Cayenne (ou du poivre blanc) et le sel, puis mixer brièvement." },
+        { "order": 4, "text": "Faire fondre le reste du beurre (175 g ; du beurre doux, car le bacon apporte déjà le sel) jusqu’à ce qu’il soit bien chaud, le verser dans un pichet et le laisser reposer 15 secondes : le petit-lait blanc se dépose au fond.\nConseil du chef : avec du beurre clarifié ou du ghee, sans petit-lait du tout, la sauce est encore meilleure, digne d’un restaurant." },
+        { "order": 5, "text": "Mixeur à pleine vitesse, verser le beurre chaud en mince filet sur les jaunes, en 45 secondes environ, en laissant le petit-lait au fond du pichet (environ 1,5 c. à s.). La sauce doit être épaisse, onctueuse et jaune pâle. Mixer encore 10 secondes en montant et en descendant le mixeur.\nSi elle est trop épaisse, ajouter de l’eau tiède, 1 c. à c. à la fois : elle doit napper les œufs sans être transparente. La verser dans un bol et la couvrir : elle reste chaude 15 minutes." },
+        { "order": 6, "text": "Œufs pochés : utiliser des œufs bien frais, sortis du réfrigérateur au dernier moment : leur blanc, plus ferme, se tient mieux à la cuisson. Casser un œuf dans une petite passoire posée sur un bol et le laisser égoutter 30 secondes en la remuant doucement, pour éliminer le blanc liquide qui fait des filaments. Le mettre dans une tasse. Faire de même avec 3 autres œufs, une tasse par œuf." },
+        { "order": 7, "text": "Remplir une grande casserole de 7,5 cm d’eau et la porter à ébullition, puis baisser le feu : de petites bulles doivent se former au fond, et la surface peut à peine frémir, sans onduler. Une grande casserole permet de pocher 4 œufs à la fois, une cocotte jusqu’à 6.\nConseil du chef : si l’eau bouge trop, les œufs s’effilochent ; si elle n’est pas assez chaude, le blanc se disperse au lieu de prendre." },
+        { "order": 8, "text": "Sans attendre que l’eau refroidisse, plonger une tasse dans l’eau pour faire glisser l’œuf doucement au fond de la casserole. Faire de même avec les 3 autres, en moins de 15 secondes.\nAu bout de 20 secondes, retourner délicatement les œufs avec une écumoire et une cuillère, en commençant par le premier. Laisser cuire 1 minute, les retourner encore, puis 30 secondes de plus : le blanc doit être pris mais souple, et le jaune coulant." },
+        { "order": 9, "text": "Égoutter les œufs sur du papier absorbant pendant 15 secondes, pas plus, sinon ils collent. Égoutter et pocher les 4 autres œufs de la même façon." },
+        { "order": 10, "text": "Dresser 2 demi-muffins par assiette. Les garnir de bacon, poser un œuf poché sur chacun et napper de sauce hollandaise. Parsemer de ciboulette et de persil hachés, et servir aussitôt.\nVariante : remplacer le bacon par du jambon (2 tranches par demi-muffin) ou du saumon fumé (environ 30 g par demi-muffin)." },
+        { "order": 11, "text": "Conseil du chef, pour un brunch : les œufs pochés et la sauce se préparent jusqu’à 2 jours à l’avance.\nŒufs pochés : à la fin du pochage, les plonger dans l’eau froide pour arrêter la cuisson, puis les garder au réfrigérateur dans une boîte fermée. Pour les réchauffer, porter une casserole d’eau à ébullition, baisser le feu au minimum, y mettre tous les œufs 30 secondes, puis les égoutter.\nSauce hollandaise : la garder au réfrigérateur dans une boîte hermétique. Pour la réchauffer, poser la boîte fermée dans un grand bol d’eau du robinet très chaude (pas brûlante) pendant 20 minutes, mélanger, renouveler l’eau si besoin, et la détendre avec un peu d’eau chaude." }
+      ],
+      "equipment": ["Four", "Petit plat allant au four", "Papier aluminium", "Grille", "Poêle", "Grille-pain", "Mixeur plongeant", "Récipient haut et étroit", "Petite casserole", "Pichet", "Bol", "Petite passoire", "4 tasses", "Grande casserole", "Écumoire", "Cuillère à soupe", "Papier absorbant", "Presse-agrumes"],
+      "sourceUrl": "https://www.recipetineats.com/eggs-benedict/"
+    },
+    {
+      "id": "roses-des-sables-080",
+      "title": "Roses des sables",
+      "status": "a_tester",
+      "description": "Des corn flakes enrobés d’une bonne dose de chocolat noir, en petits rochers croquants, sans cuisson.",
+      "imageAsset": "assets/recipes/80-roses-des-sables.jpg",
+      "dietTypes": ["vegetarian"],
+      "origin": "Français",
+      "course": "dessert",
+      "seasons": ["printemps", "ete", "automne", "hiver"],
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "difficulty": "facile",
+      "prepTimeMinutes": 15,
+      "cookTimeMinutes": 5,
+      "restTimeMinutes": 60,
+      "defaultServings": 25,
+      "servingsUnit": { "singular": "rose", "plural": "roses" },
+      "ingredients": [
+        { "ingredientId": "chocolat-noir-nestle-dessert", "name": "Chocolat noir Nestlé Dessert", "quantity": 250, "unit": "g", "category": "epicerie_seche" },
+        { "ingredientId": "beurre-doux", "name": "Beurre doux", "quantity": 60, "unit": "g", "category": "produits_laitiers_alternatives" },
+        { "ingredientId": "corn-flakes", "name": "Corn flakes nature", "quantity": 125, "unit": "g", "category": "epicerie_seche" }
+      ],
+      "steps": [
+        { "order": 1, "text": "Faire fondre doucement le beurre dans une casserole, à feu doux. Ajouter le chocolat en carrés et mélanger jusqu’à ce qu’il soit fondu et lisse, puis retirer du feu." },
+        { "order": 2, "text": "Laisser tiédir le chocolat quelques minutes : s’il est trop chaud, il ramollit les corn flakes, qui ne restent pas croquants." },
+        { "order": 3, "text": "Mettre les corn flakes dans un saladier, verser le chocolat dessus et mélanger délicatement à la maryse, sans écraser les pétales, jusqu’à ce qu’ils soient tous bien enrobés." },
+        { "order": 4, "text": "À l’aide d’une cuillère à soupe, former de petits tas sur une plaque recouverte de papier cuisson (ou dans des caissettes en papier)." },
+        { "order": 5, "text": "Mettre au réfrigérateur au moins 1 heure, jusqu’à ce que le chocolat soit bien pris.\nConservation : environ 1 semaine dans une boîte en fer au réfrigérateur." }
+      ],
+      "equipment": ["Casserole", "Saladier", "Maryse", "Cuillère à soupe", "Plaque à pâtisserie", "Papier cuisson", "Balance de cuisine"],
+      "sourceUrl": "https://www.college-broussais-dinan.ac-rennes.fr/sites/college-broussais-dinan.ac-rennes.fr/IMG/pdf/rose_des_sables.pdf"
+    },
+    {
+      "id": "pommes-airelles-081",
+      "title": "Pommes aux airelles",
+      "status": "a_tester",
+      "description": "Des demi-pommes Canada nappées de gelée de groseille et garnies d’airelles au sirop, préparées la veille puis rôties au four. Un accompagnement de famille pour le gibier, la volaille ou un rôti.",
+      "imageAsset": "assets/recipes/81-pommes-airelles.jpg",
+      "dietTypes": [
+        "vegetarian"
+      ],
+      "origin": "Français",
+      "course": "accompagnement",
+      "seasons": [
+        "automne",
+        "hiver"
+      ],
+      "months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "difficulty": "facile",
+      "prepTimeMinutes": 15,
+      "cookTimeMinutes": 25,
+      "restTimeMinutes": 0,
+      "defaultServings": 4,
+      "ingredients": [
+        {
+          "ingredientId": "pomme-canada",
+          "name": "Pomme Canada grise",
+          "quantity": 4,
+          "unit": "piece",
+          "category": "fruits_legumes"
+        },
+        {
+          "ingredientId": "gelee-groseille",
+          "name": "Gelée de groseille",
+          "quantity": 4,
+          "unit": "c_a_s",
+          "category": "epicerie_seche"
+        },
+        {
+          "ingredientId": "airelles-sirop",
+          "name": "Bocal d’airelles au sirop",
+          "quantity": 1,
+          "unit": "piece",
+          "category": "epicerie_seche"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text": "La veille, éplucher les pommes (de préférence des Canada grises, ce sont les meilleures pour cette recette), puis les couper en deux dans le sens œil-pédoncule et retirer le cœur et les pépins pour former un creux."
+        },
+        {
+          "order": 2,
+          "text": "Poser les demi-pommes sur le flanc, creux vers le haut, dans un plat à four. Étaler de la gelée de groseille sur toute la surface de chaque moitié."
+        },
+        {
+          "order": 3,
+          "text": "Égoutter les airelles en gardant leur sirop. En remplir le creux des pommes et en répartir de chaque côté. Verser un peu du sirop du bocal dans le fond du plat."
+        },
+        {
+          "order": 4,
+          "text": "Couvrir et réserver jusqu’au lendemain : le parfum des airelles s’imprègne bien dans les pommes."
+        },
+        {
+          "order": 5,
+          "text": "Le jour même, cuire au four à 180 °C, en surveillant de près : les pommes cuisent très vite, en général en moins d’une demi-heure selon le four. Elles sont prêtes quand la pointe d’un couteau s’y enfonce sans résistance, mais qu’elles se tiennent encore."
+        }
+      ],
+      "equipment": [
+        "Plat à four",
+        "Économe",
+        "Couteau",
+        "Planche à découper",
+        "Petite cuillère"
+      ]
+    },
+    {
+      "id": "patates-boules-082",
+      "title": "Patates boules",
+      "status": "a_tester",
+      "description": "Une purée de pommes de terre à l’œuf, légèrement sucrée, roulée en boules dans la farine puis dorée à la poêle. Une recette de famille.",
+      "imageAsset": "assets/recipes/82-patates-boules.jpg",
+      "dietTypes": [
+        "vegetarian"
+      ],
+      "origin": "Français",
+      "course": "accompagnement",
+      "seasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "difficulty": "facile",
+      "prepTimeMinutes": 20,
+      "cookTimeMinutes": 35,
+      "restTimeMinutes": 60,
+      "defaultServings": 4,
+      "ingredients": [
+        {
+          "ingredientId": "pomme-de-terre",
+          "name": "Pomme de terre",
+          "quantity": 900,
+          "unit": "g",
+          "category": "fruits_legumes"
+        },
+        {
+          "ingredientId": "oeuf",
+          "name": "Œuf",
+          "quantity": 1,
+          "unit": "piece",
+          "category": "produits_frais"
+        },
+        {
+          "ingredientId": "sucre-poudre",
+          "name": "Sucre en poudre",
+          "quantity": 2,
+          "unit": "c_a_s",
+          "category": "epicerie_seche"
+        },
+        {
+          "ingredientId": "sel",
+          "name": "Sel",
+          "quantity": 1,
+          "unit": "pincee",
+          "category": "epices_condiments"
+        },
+        {
+          "ingredientId": "farine",
+          "name": "Farine",
+          "category": "epicerie_seche",
+          "quantityNote": "pour rouler les boules"
+        },
+        {
+          "ingredientId": "huile-tournesol",
+          "name": "Huile de tournesol",
+          "category": "epicerie_seche",
+          "quantityNote": "pour la cuisson"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text": "Laver les pommes de terre (compter 1 à 2 pommes de terre par personne) et les cuire avec la peau dans une grande casserole d’eau, 20 à 25 minutes, jusqu’à ce que la lame d’un couteau s’enfonce sans résistance."
+        },
+        {
+          "order": 2,
+          "text": "Égoutter les pommes de terre, les peler encore chaudes et les écraser au presse-purée dans un saladier. Ajouter le sel, l’œuf et le sucre (2 à 3 c. à s. selon le goût), et bien mélanger."
+        },
+        {
+          "order": 3,
+          "text": "Mettre la pâte au réfrigérateur au moins 1 heure, pour qu’elle se tienne."
+        },
+        {
+          "order": 4,
+          "text": "Sortir la pâte. Étaler de la farine dans une assiette, former de grosses boules d’environ 10 cm avec la pâte et les rouler dans la farine."
+        },
+        {
+          "order": 5,
+          "text": "Verser de l’huile dans une poêle, de façon à bien en recouvrir le fond, et la faire bien chauffer avant d’y mettre les boules. Les cuire en les tournant pour qu’elles soient bien cuites et bien dorées tout autour."
+        }
+      ],
+      "equipment": [
+        "Grande casserole",
+        "Passoire",
+        "Économe",
+        "Presse-purée",
+        "Saladier",
+        "Assiette",
+        "Poêle"
+      ]
     }
   ]
 }

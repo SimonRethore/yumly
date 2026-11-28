@@ -1,10 +1,9 @@
 # TODO RECIPES
 
-## Petit-déjeuner (3)
+## Petit-déjeuner (2)
 
 - Brioche maison
 - Gaufres
-- Œufs Bénédicte
 
 ## Entrée (6)
 
@@ -15,11 +14,9 @@
 - Nems
 - Salade de riz au surimi : https://jow.fr/recipes/salade-de-riz-au-surimi-8t7pc8jrbdmohqfn09l4
 
-## Plat (26)
+## Plat (28)
 
 - Bò bún
-- Boeuf bourguignon : https://cuisine.journaldesfemmes.fr/recette/346736-boeuf-bourguignon
-- Chakchouka verde
 - Cordon bleu
 - Couscous royal
 - Fish and Chips : https://www.tables-auberges.com/recettes/fish-and-chips-traditionnel
@@ -27,9 +24,12 @@
 - Hachis parmentier
 - Hot Dog ???
 - Makis californiens : https://www.marmiton.org/recettes/recette_sushi-californien-maki-inverse_64650.aspx
+- Nuggets
 - Pad thaï
-- Pâtes à la bolognaise
 - Paella
+- Panini
+- Pâtes à la bolognaise
+- Poisson au beurre blanc
 - Porc au caramel
 - Porc sauté & tomates à la chinoise: https://www.hellofresh.fr/recipes/stir-fry-porc-and-tomates-a-la-chinoise-67d99aaedffcefea9daafbc4
 - Pot-au-feu
@@ -42,26 +42,25 @@
 - Tartiflette
 - Tenders
 - Uramaki thon-mayo & concombre (technique des californiens, riz des makis, avocat facultatif) : https://japan.recipetineats.com/california-rolls/
+- Viande sauce au poivre
 - Wraps
 
-## Accompagnement (6)
+## Accompagnement (3)
 
+- Frites
 - Frites de patate douce
-- Naan à l'ail
-- Pomme de terres en boules
-- Pommes aux groseilles
 - Pommes de terre sarladaises
-- Purée maison
 
-## Dessert (10)
+## Dessert (6)
 
-- Banana bread
 - Beignet aux pommes
+- Donut
 - Fondant au chocolat
-- Île flottante
 - Mi-cuit au chocolat
 - Moelleux au chocolat
 - Mousse au chocolat
-- Quatre-quarts
-- Quatre-quarts marbré au chocolat
-- Tarte aux pommes
+
+## Boisson (2)
+
+- Milk-shake
+- Smoothie

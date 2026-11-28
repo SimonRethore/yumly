@@ -31,6 +31,11 @@ List<({String label, Color color})> recipeBadges(Recipe recipe, {int max = 2}) {
 String? recipeRibbon(Recipe recipe) =>
     recipe.status == RecipeStatus.realisee ? null : recipe.status.label;
 
+/// Couleur du ruban : orange pour « À revoir », vert sinon.
+Color recipeRibbonColor(Recipe recipe) => recipe.status == RecipeStatus.aRevoir
+    ? AppColors.orangeRevoir
+    : AppColors.vertForet;
+
 class RecipeBadge extends StatelessWidget {
   const RecipeBadge({super.key, required this.label, required this.color});
 
@@ -150,6 +155,7 @@ class RecipeCard extends ConsumerWidget {
                   asset: recipe.imageAsset,
                   aspectRatio: imageAspectRatio,
                   ribbon: recipeRibbon(recipe),
+                  ribbonColor: recipeRibbonColor(recipe),
                 ),
                 if (showActions) ...[
                   Positioned(
