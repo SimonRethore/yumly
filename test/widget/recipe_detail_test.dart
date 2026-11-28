@@ -48,13 +48,69 @@ void main() {
     expect(find.text('4 personnes'), findsOneWidget);
     expect(find.text('250${nbsp}g'), findsOneWidget);
 
-    await scrollTo(tester, find.text('Râpe'));
-    expect(
-      find.text('Émincer l’oignon, hacher l’ail et râper le gingembre.'),
-      findsOneWidget,
+    final firstStep = find.text(
+      'Émincer l’oignon, hacher l’ail et râper le gingembre.',
     );
+    await scrollTo(tester, firstStep);
+    expect(firstStep, findsOneWidget);
+    await scrollTo(tester, find.text('Râpe'));
     expect(find.text('Équipements'), findsOneWidget);
     semantics.dispose();
+  });
+
+  testWidgets('section Source en bas de la fiche, avec le nom du site', (
+    tester,
+  ) async {
+    final semantics = tester.ensureSemantics();
+    await pumpYumly(tester, prefs: await freshPrefs());
+    await openCurry(tester);
+
+    await scrollTo(tester, find.text('example.com'));
+    expect(find.text('Source'), findsOneWidget);
+    expect(
+      find.bySemanticsLabel('Voir la recette d’origine sur example.com'),
+      findsOneWidget,
+    );
+    // Pas de favicon pour example.com : icône de lien par défaut.
+    expect(find.byIcon(Icons.open_in_new), findsOneWidget);
+    semantics.dispose();
+  });
+
+  testWidgets('section Source : favicon du site quand il est intégré', (
+    tester,
+  ) async {
+    final catalog = const CatalogParser()
+        .parse(File('assets/data/recipes.json').readAsStringSync())
+        .catalog;
+    await pumpYumly(tester, prefs: await freshPrefs(), catalog: catalog);
+    await tester.enterText(find.byType(TextField), 'banana');
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Banana bread').last);
+    await tester.pumpAndSettle();
+
+    await scrollTo(tester, find.text('kingarthurbaking.com'));
+    final favicon = find.byWidgetPredicate(
+      (w) =>
+          w is Image &&
+          w.image is AssetImage &&
+          (w.image as AssetImage).assetName ==
+              'assets/favicons/kingarthurbaking.com.png',
+    );
+    expect(favicon, findsOneWidget);
+    expect(find.byIcon(Icons.open_in_new), findsNothing);
+  });
+
+  testWidgets('pas de section Source sans lien d’origine', (tester) async {
+    await pumpYumly(tester, prefs: await freshPrefs());
+    await tester.enterText(find.byType(TextField), 'guacamole');
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Guacamole').last);
+    await tester.pumpAndSettle();
+
+    await scrollTo(tester, find.text('Préparation'));
+    await tester.drag(find.byType(CustomScrollView), const Offset(0, -2000));
+    await tester.pumpAndSettle();
+    expect(find.text('Source'), findsNothing);
   });
 
   testWidgets('recette à tester : étiquette au-dessus du titre', (

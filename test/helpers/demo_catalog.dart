@@ -11,6 +11,7 @@ const String demoCatalogJson = r'''
       "title": "Curry de lentilles corail",
       "description": "Un plat parfumé et réconfortant, prêt en 45 minutes.",
       "imageAsset": "assets/recipes/curry-lentilles.jpg",
+      "sourceUrl": "https://www.example.com/curry-lentilles",
       "dietTypes": ["vegan", "vegetarian"],
       "origin": "Indien",
       "course": "plat",

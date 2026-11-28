@@ -43,7 +43,7 @@ Un catalogue d'une version inconnue est **rejeté** avec un message explicite
 | `ingredients`     | liste             | oui         | Ordonnée, voir ci-dessous.                                    |
 | `steps`           | liste             | oui         | Voir ci-dessous.                                              |
 | `equipment`       | liste de textes   | non         | Section masquée si vide.                                      |
-| `sourceUrl`       | texte             | non         | Lien vers la recette d'origine, adresse `http` ou `https` complète. |
+| `sourceUrl`       | texte             | non         | Lien vers la recette d'origine, adresse `http` ou `https` complète. Affiché en bas de la fiche avec le favicon du site (`assets/favicons/<domaine>.png`, voir `tool/favicons.py`). |
 | `status`          | valeur contrôlée  | non (`realisee`) | `realisee` (déjà réalisée), `a_tester` (pas encore testée) ou `a_revoir` (testée, pas convaincante : exclue des rubriques de l'accueil). |
 
 Les valeurs contrôlées inconnues (faute de frappe, nouvelle valeur) sont

@@ -36,6 +36,7 @@ dependencies:
   shared_preferences: ^2.5.6
   flutter_localizations:
     sdk: flutter
+  url_launcher: ^6.3.3
 
 dev_dependencies:
   flutter_test:
@@ -62,6 +63,8 @@ flutter:
   assets:
     - assets/data/
     - assets/recipes/
+    # Favicons des sites sources, générés par tool/favicons.py.
+    - assets/favicons/
     - assets/branding/
 
     # Licences OFL des polices, affichées dans « Licences des composants ».

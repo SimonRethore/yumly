@@ -138,8 +138,24 @@ Le catalogue intégré contient les recettes personnelles. Les 8 recettes de dé
 4. Utiliser uniquement les unités normalisées.
 5. Définir les étapes avec des `order` uniques.
 6. Ajouter la photo (voir ci-dessous) et renseigner `imageAsset`.
-7. Valider : `flutter test test/unit/catalog_parser_test.dart`.
-8. Lancer l'application et vérifier la fiche.
+7. Si `sourceUrl` pointe vers un nouveau site, récupérer son favicon (voir
+   ci-dessous).
+8. Valider : `flutter test test/unit/catalog_parser_test.dart`.
+9. Lancer l'application et vérifier la fiche.
+
+### Favicons des sites sources
+
+La section « Source » de la fiche affiche le favicon du site, intégré à
+l'application (aucune requête réseau). `tool/favicons.py` télécharge l'icône
+de chaque site cité dans les `sourceUrl` qui n'en a pas encore et l'enregistre
+dans `assets/favicons/<domaine>.png` (sans « www. ») :
+
+```bash
+python3 tool/favicons.py           # --force pour tout retélécharger
+```
+
+Vérifier l'icône obtenue. Un site sans icône exploitable garde l'icône de
+lien par défaut.
 
 ### Ajouter une image
 

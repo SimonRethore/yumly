@@ -19,6 +19,7 @@ flutter test test/widget/catalog_screen_test.dart --name "tri"   # single test b
 flutter test integration_test                 # same journey on a real device/emulator
 flutter build apk --release
 python3 tool/screenshots.py               # README screenshots from a plugged-in Android phone (see README)
+python3 tool/favicons.py                  # download favicons of new sourceUrl sites into assets/favicons/
 ```
 
 ## Architecture
@@ -34,6 +35,7 @@ python3 tool/screenshots.py               # README screenshots from a plugged-in
 
 - Reuse existing `ingredientId`s, and keep `name` and `category` identical for a given `ingredientId` across recipes: the parser warns on mismatches, and `catalog_parser_test` requires zero warnings.
 - Ids are `<slug>-<NNN>` with the next sequential number. New recipes use `"status": "a_tester"`, which puts them in the home page's « À tester » section. `"a_revoir"` marks a tested recipe the owner wasn't convinced by: it is left out of the home carousels.
+- When `sourceUrl` points to a site with no `assets/favicons/<domain>.png` yet (domain without `www.`), run `python3 tool/favicons.py` and check the icon. Without one, the « Source » section shows a generic link icon.
 - Photos go in `assets/recipes/<N>-<slug>.jpg`, where `N` is the recipe id number without leading zeros and `slug` the id without its number (`lasagnes-bolognaise-001` → `1-lasagnes-bolognaise.jpg`). They are JPEG, roughly 16:10, and referenced by `imageAsset`. No pubspec change is needed.
 - The recipe count is hard-coded in tests. When adding or removing recipes, update `hasLength(N)` in `test/unit/catalog_parser_test.dart` and the « N recettes » / « Voir N recettes » strings in `test/widget/catalog_screen_test.dart`.
 - `TODO_RECIPES.md` is the backlog of recipes to add. Remove an entry once it is added and update the section count.

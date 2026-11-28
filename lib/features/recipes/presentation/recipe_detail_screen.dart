@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../../../app/theme/app_colors.dart';
 import '../../../core/formatting/quantity_formatter.dart';
@@ -211,10 +212,91 @@ class _RecipeDetailState extends ConsumerState<_RecipeDetail> {
                     ],
                   ),
                 ],
+                if (recipe.sourceUrl case final url?) ...[
+                  const SizedBox(height: 20),
+                  _SectionTitle('Source'),
+                  const SizedBox(height: 8),
+                  _SourceLink(url: url),
+                ],
               ],
             ),
           ),
         ],
+      ),
+    );
+  }
+}
+
+/// Lien vers la recette d'origine, ouvert dans le navigateur. Le texte
+/// affiche le nom du site, sans « www. », précédé de son favicon
+/// (`assets/favicons/<site>.png`, généré par `tool/favicons.py`) ou, à
+/// défaut, d'une icône de lien.
+class _SourceLink extends StatelessWidget {
+  const _SourceLink({required this.url});
+
+  final String url;
+
+  String get _site {
+    final host = (Uri.tryParse(url)?.host ?? '').toLowerCase();
+    final site = host.startsWith('www.') ? host.substring(4) : host;
+    return site.isEmpty ? url : site;
+  }
+
+  Future<void> _open(BuildContext context) async {
+    final messenger = ScaffoldMessenger.of(context);
+    var opened = false;
+    try {
+      opened = await launchUrl(
+        Uri.parse(url),
+        mode: LaunchMode.externalApplication,
+      );
+    } on Exception {
+      opened = false;
+    }
+    if (!opened) {
+      messenger.showSnackBar(
+        const SnackBar(content: Text('Impossible d’ouvrir le lien.')),
+      );
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final style = Theme.of(context).textTheme.bodyLarge?.copyWith(
+      color: AppColors.vertForet,
+      fontWeight: FontWeight.w600,
+      decoration: TextDecoration.underline,
+      decorationColor: AppColors.vertForet,
+    );
+    return Semantics(
+      link: true,
+      label: 'Voir la recette d’origine sur $_site',
+      excludeSemantics: true,
+      child: InkWell(
+        onTap: () => _open(context),
+        borderRadius: BorderRadius.circular(8),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(vertical: 8),
+          child: Row(
+            children: [
+              ClipRRect(
+                borderRadius: BorderRadius.circular(4),
+                child: Image.asset(
+                  'assets/favicons/$_site.png',
+                  width: 20,
+                  height: 20,
+                  errorBuilder: (_, _, _) => const Icon(
+                    Icons.open_in_new,
+                    size: 20,
+                    color: AppColors.vertForet,
+                  ),
+                ),
+              ),
+              const SizedBox(width: 8),
+              Flexible(child: Text(_site, style: style)),
+            ],
+          ),
+        ),
       ),
     );
   }
