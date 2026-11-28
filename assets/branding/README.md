@@ -1,20 +1,18 @@
-# Assets de marque
+# Brand assets
 
-Fichiers fournis avec la charte :
+Files provided with the brand guidelines:
 
-- `logo_horizontal.png` — logo horizontal (toque à gauche du lettrage, fond
-  transparent, 724 × 230 px). Affiché dans l'en-tête de l'accueil
+- `logo_horizontal.png`: horizontal logo (chef's hat left of the lettering,
+  transparent background, 724 × 230 px). Shown in the home page header
   (`lib/core/widgets/brand_title.dart`).
-- `logo.png` — logo vertical (fond transparent, 418 × 355 px). Non affiché
-  dans l'application ; sa copie `assets/app_icon/splash_logo.png` sert à
-  l'écran de lancement.
+- `logo.png`: vertical logo (transparent background, 418 × 355 px). Not shown
+  in the app; its copy `assets/app_icon/splash_logo.png` is used on the splash
+  screen.
 
-L'icône d'application est dans `assets/app_icon/` (hors bundle, voir son
-README).
+The app icon is in `assets/app_icon/` (not bundled, see its README).
 
-Les fichiers fournis `logo.svg` et `logo_horizontal.svg` ne sont pas
-utilisés : ils ne contiennent que des PNG embarqués (418 × 355, et 298 × 180
-+ 314 × 125), sans tracés vectoriels, donc pas plus nets que les PNG.
-Souhaitable : un vrai SVG vectoriel ou un PNG du logo horizontal d'au moins
-~1 500 px de large (à 40 px de haut sur un écran 3×, l'affichage utilise
-~380 × 120 px).
+The provided `logo.svg` and `logo_horizontal.svg` files are not used: they
+only contain embedded PNGs (418 × 355, and 298 × 180 + 314 × 125), with no
+vector paths, so they are no sharper than the PNGs. Nice to have: a real
+vector SVG, or a PNG of the horizontal logo at least ~1,500 px wide (at 40 px
+high on a 3× screen, the display uses ~380 × 120 px).

@@ -2,9 +2,9 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-Yumly is an offline French recipe app in Flutter (iOS/Android): no backend, no account. The catalog and photos ship with the build; favorites, the shopping list and checked items live in `shared_preferences`. The UI, code comments, docs and test names are in French; commit messages are in English (`feat: …`).
+Yumly is an offline French recipe app in Flutter (iOS/Android): no backend, no account. The catalog and photos ship with the build; favorites, the shopping list and checked items live in `shared_preferences`. The UI, code comments and test names are in French. Docs (`README.md`, `docs/`, asset READMEs) and commit messages are in English (`feat: …`). `TODO_RECIPES.md`, `TODO_REVIEW.md` and `assets/INITIAL_SPEC.md` stay in French.
 
-`README.md` holds the full setup, architecture rationale and known limitations. `docs/FORMAT_RECETTES.md` is the authoritative recipe JSON spec (fields, units, product categories, `ingredientId` conventions). Product spec: `assets/INITIAL_SPEC.md`.
+`README.md` holds the full setup, architecture rationale and known limitations. `docs/RECIPE_FORMAT.md` is the authoritative recipe JSON spec (fields, units, product categories, `ingredientId` conventions). Product spec: `assets/INITIAL_SPEC.md`.
 
 ## Commands
 
@@ -40,7 +40,7 @@ python3 tool/favicons.py                  # download favicons of new sourceUrl s
 - The recipe count is hard-coded in tests. When adding or removing recipes, update `hasLength(N)` in `test/unit/catalog_parser_test.dart` and the « N recettes » / « Voir N recettes » strings in `test/widget/catalog_screen_test.dart`.
 - `TODO_RECIPES.md` is the backlog of recipes to add. Remove an entry once it is added and update the section count.
 - If a recipe needed a decision or leaves a doubt, add a line to `TODO_REVIEW.md` (see below).
-- For HelloFresh sources, convert box containers ("1 paquet", "½ sachet"), house spice blends and labels with the equivalences in `docs/CONVERSIONS_HELLOFRESH.md`. Update that file with every HelloFresh recipe added or edited: add each new equivalence, add the recipe to the rows it reuses, and list under « À harmoniser » any conversion that contradicts an existing one.
+- For HelloFresh sources, convert box containers ("1 paquet", "½ sachet"), house spice blends and labels with the equivalences in `docs/HELLOFRESH_CONVERSIONS.md`. Update that file with every HelloFresh recipe added or edited: add each new equivalence, add the recipe to the rows it reuses, and list under « À harmoniser » any conversion that contradicts an existing one.
 
 ## `TODO_REVIEW.md`
 

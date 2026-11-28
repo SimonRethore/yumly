@@ -1,12 +1,12 @@
-# Photos des recettes
+# Recipe photos
 
-Une recette sans photo (champ `imageAsset` absent ou fichier manquant)
-affiche un placeholder aux couleurs de la charte.
+A recipe without a photo (no `imageAsset` field, or a missing file) shows a
+placeholder in the brand colors.
 
-Chaque fichier doit correspondre au champ `imageAsset` d'une recette de
-`assets/data/recipes.json`. Nom : `<numéro>-<slug>.jpg`, d’après l’identifiant
-de la recette (`lasagnes-bolognaise-001` → `1-lasagnes-bolognaise.jpg`).
+Each file must match the `imageAsset` field of a recipe in
+`assets/data/recipes.json`. Name: `<number>-<slug>.jpg`, after the recipe id
+(`lasagnes-bolognaise-001` → `1-lasagnes-bolognaise.jpg`).
 
-Recommandations : JPEG, ratio 16:10, environ 1600 × 1000 px, moins de 300 Ko,
-droits d'utilisation vérifiés. Un fichier déposé ici est pris en compte à la
-compilation suivante, sans autre modification.
+Recommendations: JPEG, 16:10 ratio, about 1600 × 1000 px, under 300 KB, usage
+rights checked. A file added here is picked up at the next build, with no other
+change.

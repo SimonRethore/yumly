@@ -1,194 +1,198 @@
-<div align="center"><img align="center" src="./assets/app_icon/app_icon.png" width="100" alt="Logo de l'application"/></div>
+<div align="center"><img align="center" src="./assets/app_icon/app_icon.png" width="100" alt="App logo"/></div>
 <h1 align="center">Yumly</h1>
 
 <br/>
 
-Application mobile française (iOS et Android) pour découvrir des recettes,
-ajuster les quantités selon le nombre de convives, garder ses favoris et
-préparer une liste de courses consolidée.
+French mobile app (iOS and Android) to discover recipes, scale quantities to
+the number of guests, keep favorites and build a consolidated shopping list.
+The app's interface is in French.
 
-Entièrement **hors ligne** : aucun compte, aucun backend, aucune API. Le
-catalogue et les photos sont intégrés à la compilation ; favoris, liste de
-courses et cases cochées restent sur l'appareil.
+Fully **offline**: no account, no backend, no API. The catalog and photos are
+bundled at build time; favorites, the shopping list and checked items stay on
+the device.
 
-Référence produit : [`assets/INITIAL_SPEC.md`](assets/INITIAL_SPEC.md). Charte graphique :
+Product reference: [`assets/INITIAL_SPEC.md`](assets/INITIAL_SPEC.md) (in
+French). Brand guidelines:
 [`assets/charte_graphique.png`](assets/charte_graphique.png).
 
-## Aperçu
+## Preview
 
 <table>
   <tr>
-    <td align="center"><img src="docs/screenshots/1-accueil.png" width="250" alt="Accueil"/></td>
-    <td align="center"><img src="docs/screenshots/2-recette.png" width="250" alt="Fiche recette"/></td>
-    <td align="center"><img src="docs/screenshots/3-ingredients.png" width="250" alt="Ingrédients"/></td>
+    <td align="center"><img src="docs/screenshots/1-accueil.png" width="250" alt="Home"/></td>
+    <td align="center"><img src="docs/screenshots/2-recette.png" width="250" alt="Recipe page"/></td>
+    <td align="center"><img src="docs/screenshots/3-ingredients.png" width="250" alt="Ingredients"/></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/4-preparation.png" width="250" alt="Préparation"/></td>
-    <td align="center"><img src="docs/screenshots/5-liste-de-courses.png" width="250" alt="Liste de courses"/></td>
-    <td align="center"><img src="docs/screenshots/6-ingredients-a-acheter.png" width="250" alt="Ingrédients à acheter"/></td>
+    <td align="center"><img src="docs/screenshots/4-preparation.png" width="250" alt="Steps"/></td>
+    <td align="center"><img src="docs/screenshots/5-liste-de-courses.png" width="250" alt="Shopping list"/></td>
+    <td align="center"><img src="docs/screenshots/6-ingredients-a-acheter.png" width="250" alt="Ingredients to buy"/></td>
   </tr>
 </table>
 
-## Prérequis
+## Requirements
 
-- Flutter **stable 3.47** ou plus récent (Dart 3.13), testé avec Flutter 3.47.7.
-- Android : Android SDK (via Android Studio) et un émulateur ou appareil.
-- iOS : macOS avec Xcode et CocoaPods.
+- Flutter **stable 3.47** or later (Dart 3.13), tested with Flutter 3.47.7.
+- Android: Android SDK (via Android Studio) and an emulator or device.
+- iOS: macOS with Xcode and CocoaPods.
 
-Vérifier l'environnement avec `flutter doctor`.
+Check the environment with `flutter doctor`.
 
-## Installation et lancement
+## Setup and running
 
 ```bash
 flutter pub get
-flutter run                     # appareil / émulateur par défaut
-flutter run -d <id-appareil>    # liste des appareils : flutter devices
+flutter run                     # default device / emulator
+flutter run -d <device-id>      # list devices: flutter devices
 ```
 
-Builds :
+Builds:
 
 ```bash
 flutter build apk --release     # Android
-flutter build ios --release     # iOS (sur macOS)
+flutter build ios --release     # iOS (on macOS)
 ```
 
-## Qualité
+## Quality
 
 ```bash
-dart format .                   # formatage
-flutter analyze                 # analyse statique
-flutter test                    # tests unitaires, widgets et parcours (sans appareil)
-flutter test integration_test   # parcours essentiel sur appareil / émulateur
+dart format .                   # formatting
+flutter analyze                 # static analysis
+flutter test                    # unit, widget and journey tests (no device)
+flutter test integration_test   # core journey on a device / emulator
 ```
 
-| Dossier                | Contenu                                                              |
+| Folder                 | Contents                                                             |
 | ---------------------- | -------------------------------------------------------------------- |
-| `test/unit/`           | Catalogue, recherche, filtres, formatage, conversions, fusion, texte copié, persistance |
-| `test/widget/`         | Catalogue, filtres, fiche, portions, favoris, liste, ingrédients, copie, texte ×2 |
-| `test/integration/`    | Parcours essentiel complet, exécuté par `flutter test` sans appareil |
-| `integration_test/`    | Même parcours sur appareil réel (`journey.dart` partagé)             |
+| `test/unit/`           | Catalog, search, filters, formatting, conversions, merging, copied text, persistence |
+| `test/widget/`         | Catalog, filters, recipe page, servings, favorites, list, ingredients, copy, 2× text scale |
+| `test/integration/`    | Full core journey, run by `flutter test` without a device            |
+| `integration_test/`    | Same journey on a real device (shared `journey.dart`)                |
 
-### Captures d'écran
+Test names are in French.
 
-Les captures de l'aperçu (`docs/screenshots/`) se régénèrent depuis un
-téléphone Android branché, avec l'application en release installée :
+### Screenshots
+
+The preview screenshots (`docs/screenshots/`) are regenerated from a plugged-in
+Android phone with the release app installed:
 
 ```bash
 flutter build apk --release
-adb install -r build/app/outputs/flutter-apk/app-release.apk   # garde les données
-python3 tool/screenshots.py                                    # --device <id> si plusieurs appareils
+adb install -r build/app/outputs/flutter-apk/app-release.apk   # keeps the data
+python3 tool/screenshots.py                                    # --device <id> if several devices
 ```
 
-Le téléphone doit être déverrouillé, en français, avec une liste de courses
-contenant quelques produits cochés ; ne pas le toucher pendant la capture.
-Le script (Python 3 et Pillow) ne modifie aucune donnée : il trouve les
-éléments par leur libellé d'accessibilité, fait défiler, capture, puis rogne
-les barres système. La recette montrée est réglée en tête du script
-(`RECIPE_QUERY`, `RECIPE_TITLE`).
+The phone must be unlocked, set to French, with a shopping list containing a
+few checked items; don't touch it during the capture. The script (Python 3 and
+Pillow) doesn't modify any data: it finds elements by their accessibility
+label, scrolls, captures, then crops out the system bars. The recipe shown is set
+at the top of the script (`RECIPE_QUERY`, `RECIPE_TITLE`).
 
 ## Architecture
 
 ```
 lib/
-  app/            application, routes (go_router), coque de navigation, thème
-  core/           formatage (quantités, texte), stockage local, widgets communs
+  app/            application, routes (go_router), navigation shell, theme
+  core/           formatting (quantities, text), local storage, shared widgets
   features/
-    recipes/      catalogue : chargement/validation, modèles, filtres, écrans
-    favorites/    favoris persistés
-    shopping_list/ liste active, consolidation des ingrédients, cases cochées
-    settings/     informations
+    recipes/      catalog: loading/validation, models, filters, screens
+    favorites/    persisted favorites
+    shopping_list/ active list, ingredient consolidation, checked items
+    settings/     app information
 ```
 
-Choix techniques :
+Technical choices:
 
-- **Riverpod 3** (`flutter_riverpod`) : catalogue, filtres, favoris, liste
-  active, ingrédients consolidés et cases cochées sont des providers ; les
-  calculs (filtres, agrégation, formatage) sont des fonctions pures testées
-  sans interface.
-- **go_router** (`StatefulShellRoute`) : quatre onglets avec une pile de
-  navigation propre à chacun ; la fiche recette s'ouvre dans l'onglet
-  courant et le retour système revient à l'écran précédent.
-- **shared_preferences** : chaque état (favoris, liste active, cases cochées)
-  est stocké séparément en JSON dans une enveloppe versionnée. Une donnée
-  corrompue ou d'une version inconnue réinitialise uniquement l'état
-  concerné, avec un message à l'utilisateur.
-- **Aucune duplication** : la liste active ne stocke que `recipeId` +
-  portions ; les ingrédients sont recalculés depuis le catalogue. Les cases
-  cochées sont indexées par `ingredientId|dimension` et les clés orphelines
-  sont supprimées dès qu'un ingrédient disparaît.
-- Presse-papiers via l'API Flutter standard (`Clipboard`), sans permission.
-- Interface en français (`flutter_localizations`, locale `fr_FR`).
+- **Riverpod 3** (`flutter_riverpod`): the catalog, filters, favorites, active
+  list, consolidated ingredients and checked items are providers; the logic
+  (filters, aggregation, formatting) lives in pure functions tested without UI.
+- **go_router** (`StatefulShellRoute`): four tabs, each with its own navigation
+  stack; the recipe page opens in the current tab and the system back button
+  returns to the previous screen.
+- **shared_preferences**: each state (favorites, active list, checked items)
+  is stored separately as JSON in a versioned envelope. Corrupt data or data
+  from an unknown version resets only the affected state, with a message to
+  the user.
+- **No duplication**: the active list stores only `recipeId` + servings; the
+  ingredients are recomputed from the catalog. Checked items are keyed by
+  `ingredientId|dimension`, and orphaned keys are removed as soon as an
+  ingredient disappears.
+- Clipboard through the standard Flutter API (`Clipboard`), no permission
+  needed.
+- **url_launcher**: the « Source » link on the recipe page opens in the
+  browser; the app itself makes no network requests.
+- French interface (`flutter_localizations`, `fr_FR` locale). Code comments
+  are in French as well.
 
-## Catalogue, recettes et photos
+## Catalog, recipes and photos
 
-- Catalogue : `assets/data/recipes.json` — format complet, unités,
-  catégories et conventions d'identifiants dans
-  [`docs/FORMAT_RECETTES.md`](docs/FORMAT_RECETTES.md).
-- Photos : `assets/recipes/` (dossier déjà déclaré dans `pubspec.yaml`).
+- Catalog: `assets/data/recipes.json`. Full format, units, categories and
+  identifier conventions in [`docs/RECIPE_FORMAT.md`](docs/RECIPE_FORMAT.md).
+- Photos: `assets/recipes/` (folder already declared in `pubspec.yaml`).
 
-Le catalogue intégré contient les recettes personnelles. Les 8 recettes de démonstration servent uniquement aux tests
-(`test/helpers/demo_catalog.dart`).
+The bundled catalog holds the personal recipes. The 8 demo recipes are used
+only by tests (`test/helpers/demo_catalog.dart`).
 
-### Ajouter une recette
+### Adding a recipe
 
-1. Choisir un `id` unique et stable (ex. `soupe-poireaux-009`).
-2. Renseigner les métadonnées et les temps.
-3. Associer chaque ingrédient à un `ingredientId` canonique (réutiliser
-   ceux qui existent déjà : `oignon`, `ail`, `huile-olive`…).
-4. Utiliser uniquement les unités normalisées.
-5. Définir les étapes avec des `order` uniques.
-6. Ajouter la photo (voir ci-dessous) et renseigner `imageAsset`.
-7. Si `sourceUrl` pointe vers un nouveau site, récupérer son favicon (voir
-   ci-dessous).
-8. Valider : `flutter test test/unit/catalog_parser_test.dart`.
-9. Lancer l'application et vérifier la fiche.
+1. Choose a unique, stable `id` (e.g. `soupe-poireaux-009`).
+2. Fill in the metadata and times.
+3. Map each ingredient to a canonical `ingredientId` (reuse existing ones:
+   `oignon`, `ail`, `huile-olive`…).
+4. Use only the normalized units.
+5. Define the steps with unique `order` values.
+6. Add the photo (see below) and set `imageAsset`.
+7. If `sourceUrl` points to a new site, fetch its favicon (see below).
+8. Validate: `flutter test test/unit/catalog_parser_test.dart`.
+9. Run the app and check the recipe page.
 
-### Favicons des sites sources
+### Source site favicons
 
-La section « Source » de la fiche affiche le favicon du site, intégré à
-l'application (aucune requête réseau). `tool/favicons.py` télécharge l'icône
-de chaque site cité dans les `sourceUrl` qui n'en a pas encore et l'enregistre
-dans `assets/favicons/<domaine>.png` (sans « www. ») :
+The recipe page's « Source » section shows the site's favicon, bundled with
+the app (no network request). `tool/favicons.py` downloads the icon of every
+site referenced by a `sourceUrl` that has no icon yet, and saves it as
+`assets/favicons/<domain>.png` (without `www.`):
 
 ```bash
-python3 tool/favicons.py           # --force pour tout retélécharger
+python3 tool/favicons.py           # --force to download everything again
 ```
 
-Vérifier l'icône obtenue. Un site sans icône exploitable garde l'icône de
-lien par défaut.
+Check the resulting icon. A site without a usable icon keeps the default link
+icon.
 
-### Ajouter une image
+### Adding an image
 
-1. Déposer le fichier dans `assets/recipes/` (JPEG 16:10, ~1600 × 1000 px,
-   < 300 Ko, droits vérifiés).
-2. Le nommer `<numéro>-<slug>.jpg` d’après l’identifiant de la recette
-   (`soupe-poireaux-009` → `9-soupe-poireaux.jpg`) et référencer son chemin
-   dans `imageAsset` (ex. `assets/recipes/9-soupe-poireaux.jpg`).
-3. Relancer la compilation (`flutter run`) : aucune autre déclaration n'est
-   nécessaire. Une image absente est remplacée par un placeholder et
-   signalée dans la console (`[Yumly] Catalogue : …`).
+1. Put the file in `assets/recipes/` (JPEG 16:10, ~1600 × 1000 px, < 300 KB,
+   usage rights checked).
+2. Name it `<number>-<slug>.jpg` after the recipe id
+   (`soupe-poireaux-009` → `9-soupe-poireaux.jpg`) and reference its path in
+   `imageAsset` (e.g. `assets/recipes/9-soupe-poireaux.jpg`).
+3. Rebuild (`flutter run`): nothing else needs to be declared. A missing image
+   is replaced by a placeholder and reported in the console
+   (`[Yumly] Catalogue : …`).
 
-## Limites connues et éléments à fournir
+## Known limitations and missing assets
 
-- **Logo et icône** : intégrés (logo horizontal dans l'en-tête, icônes iOS
-  et Android adaptative générées par `dart run flutter_launcher_icons`). Voir
-  [`assets/branding/README.md`](assets/branding/README.md) et
+- **Logo and icon**: bundled (horizontal logo in the header; iOS icons and
+  the Android adaptive icon, generated by `dart run flutter_launcher_icons`). See
+  [`assets/branding/README.md`](assets/branding/README.md) and
   [`assets/app_icon/README.md`](assets/app_icon/README.md).
-- **Écran de lancement** : fond crème et logo, généré par
-  `dart run flutter_native_splash:create` (voir `assets/app_icon/README.md`).
-- **Logo vectoriel** : les SVG fournis n'embarquent que des PNG ; un vrai SVG
-  ou un PNG plus grand améliorerait la netteté de l'en-tête.
-- **Polices** : Fredoka et Inter intégrées (OFL 1.1), voir
+- **Splash screen**: cream background and logo, generated by
+  `dart run flutter_native_splash:create` (see `assets/app_icon/README.md`).
+- **Vector logo**: the provided SVGs only embed PNGs; a real SVG or a larger
+  PNG would make the header sharper.
+- **Fonts**: Fredoka and Inter bundled (OFL 1.1), see
   [`assets/fonts/README.md`](assets/fonts/README.md).
-- **Photos des recettes** : aucune ; placeholder aux couleurs de la charte.
-  Liste attendue dans [`assets/recipes/README.md`](assets/recipes/README.md).
-- **Catalogue réel** : à fournir ; le catalogue actuel est fictif.
-- **Couleurs** : codes lus sur l'image de charte, à confirmer avec les
-  fichiers sources. Un vert assombri (`#0B4D3A`) est utilisé pour le texte
-  sur Jaune Soleil, le Vert Forêt `#0F5D46` n'atteignant que 4,4:1 de
-  contraste (seuil WCAG AA : 4,5:1).
-- Ajouter depuis une **carte** une recette déjà présente conserve ses
-  portions (aucun nombre n'est choisi sur la carte) ; depuis la **fiche**,
-  les portions sont mises à jour avec la valeur affichée.
-- La version affichée dans Paramètres (`lib/app/app_info.dart`) est à
-  garder synchronisée avec `pubspec.yaml`.
+- **Colors**: codes read from the brand guidelines image, to be confirmed with
+  the source files. A darker green (`#0B4D3A`) is used for text on Jaune
+  Soleil, since Vert Forêt `#0F5D46` only reaches a 4.4:1 contrast ratio
+  (WCAG AA threshold: 4.5:1).
+- Adding a recipe from a **card** when it is already in the list keeps its
+  servings (no number is chosen on the card); from the **recipe page**, the
+  servings are updated to the displayed value.
+- The version shown in « Paramètres » (Settings, `lib/app/app_info.dart`) must be kept in sync
+  with `pubspec.yaml`.
+- App limitations found while entering recipes, and data-entry decisions
+  waiting for review, are listed in [`TODO_REVIEW.md`](TODO_REVIEW.md) (in
+  French). The recipes still to add are in
+  [`TODO_RECIPES.md`](TODO_RECIPES.md).

@@ -1,17 +1,17 @@
-# Polices de la charte
+# Brand fonts
 
-Polices intégrées (SIL Open Font License 1.1, licences jointes) :
+Bundled fonts (SIL Open Font License 1.1, licenses included):
 
-- **Fredoka** (titres) : `Fredoka-Regular`, `-Medium`, `-SemiBold`, `-Bold`.
-  Licence : `OFL-Fredoka.txt`.
-- **Inter** (texte courant) : version statique « 18pt » (taille optique adaptée
-  au texte courant), renommée `Inter-Regular`, `-Medium`, `-SemiBold`, `-Bold`.
-  Licence : `OFL-Inter.txt`.
+- **Fredoka** (headings): `Fredoka-Regular`, `-Medium`, `-SemiBold`, `-Bold`.
+  License: `OFL-Fredoka.txt`.
+- **Inter** (body text): static "18pt" version (optical size suited to body
+  text), renamed `Inter-Regular`, `-Medium`, `-SemiBold`, `-Bold`.
+  License: `OFL-Inter.txt`.
 
-Source : fichiers de polices fournis avec la charte. Les familles sont déclarées
-dans la section `fonts:` de `pubspec.yaml` et utilisées par
-`lib/app/theme/app_typography.dart`. Les licences sont affichées dans
-Paramètres → « Licences des composants ».
+Source: font files provided with the brand guidelines. The families are
+declared in the `fonts:` section of `pubspec.yaml` and used by
+`lib/app/theme/app_typography.dart`. The licenses are shown in « Paramètres » →
+« Licences des composants » (Settings → Component licenses).
 
-Pour ajouter une graisse, copier le fichier statique correspondant puis le
-déclarer avec son `weight` dans `pubspec.yaml`.
+To add a weight, copy the matching static file, then declare it with its
+`weight` in `pubspec.yaml`.

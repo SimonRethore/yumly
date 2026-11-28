@@ -1,25 +1,25 @@
-# Icône d'application
+# App icon
 
-Sources des icônes (ce dossier n'est **pas** embarqué dans l'application) :
+Icon sources (this folder is **not** bundled in the app):
 
-- `app_icon.png` — icône fournie (`1024x1024.png`), 1024 × 1024, fond
-  crème `#FAF7EF`, sans transparence. Utilisée pour iOS et pour l'icône
-  Android classique.
-- `app_icon_foreground.png` — même dessin avec le fond rendu transparent :
-  premier plan de l'icône adaptative Android (fond `#FAF7EF`). La marge de
-  16 % ajoutée par le générateur place le dessin dans la zone de sécurité
-  des masques ronds.
-- `splash_logo.png` — logo vertical, centré sur fond crème `#FFF8EF` dans
-  l'écran de lancement (Android < 12 et iOS).
-- `splash_android12.png` — dessin de l'icône réduit pour tenir dans le
-  cercle visible de l'écran de lancement système d'Android 12+.
+- `app_icon.png`: provided icon (`1024x1024.png`), 1024 × 1024, cream
+  background `#FAF7EF`, no transparency. Used for iOS and for the legacy
+  Android icon.
+- `app_icon_foreground.png`: same artwork with the background made
+  transparent; used as the foreground of the Android adaptive icon
+  (background `#FAF7EF`). The 16% margin added by the generator keeps the
+  artwork inside the safe zone of round masks.
+- `splash_logo.png`: vertical logo, centered on a cream `#FFF8EF` background
+  on the splash screen (Android < 12 and iOS).
+- `splash_android12.png`: the icon artwork scaled down to fit in the visible
+  circle of the Android 12+ system splash screen.
 
-Régénérer après modification :
+Regenerate after a change:
 
 ```bash
-dart run flutter_launcher_icons        # icônes
-dart run flutter_native_splash:create  # écran de lancement
+dart run flutter_launcher_icons        # icons
+dart run flutter_native_splash:create  # splash screen
 ```
 
-Configuration : sections `flutter_launcher_icons:` et
-`flutter_native_splash:` de `pubspec.yaml`.
+Configuration: the `flutter_launcher_icons:` and `flutter_native_splash:`
+sections of `pubspec.yaml`.

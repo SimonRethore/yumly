@@ -28,7 +28,7 @@ class CatalogParseResult {
 }
 
 /// Désérialise et valide le catalogue JSON (format décrit dans
-/// `docs/FORMAT_RECETTES.md`).
+/// `docs/RECIPE_FORMAT.md`).
 class CatalogParser {
   const CatalogParser();
 
